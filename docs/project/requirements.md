@@ -266,19 +266,19 @@ source: 2026-11-14-safety-currency-split-guard
 Change surface is closed. Only the E-02, I-01, and I-02 rows at docs/PACK-BACKLOG.md:218, 258, and 259 change, and each edit stays inside the row's primary sources cell as a decision note appended after any pin note the separate pin sweep writes, with one exception: the I-01 note replaces that row's "periodic reviews noted" phrase in place rather than appending, and no other part of that cell changes; all other notes append. No pack body, pin record, catalogue entry, routing row, classification assignment, row status, Counts value, chapter sketch, wave sequence item, SOURCE-VETTING line, or tooling file changes. Draft material is never recorded as current: DG-1462 ML25259A323 and DG-1471 ML25349B314 stay labelled pending drafts, draft Section 15.0 Rev 4 ML22319A149 stays labelled draft above the final Rev 3 baseline, and RG 1.100 and RG 1.138 stay labelled unpinned candidates. A resolving live listing at execution that conflicts with a recorded decision fact (Chapter 15 row structure or baseline, RG 1.208 final revision or periodic review state, or RG 1.60 family membership) stops that row's edit for maintainer re-vetting per req-31; the executor records the discrepancy and the lookup date in the row and writes no decision note for that row. Akamai 403 responses to bare fetches are a channel outcome only, never a content verdict, and never justify rewriting a decision from memory.
 
 ## req-45
-status: accepted
+status: verified
 source: 2026-11-14-ci-gate-snapshot-lifecycle
 
 In tooling/test_ci_gate.py main() section 4, construction of each retry candidate TemporaryDirectory happens inside the attempt try-block. A creation OSError records last_error and falls through to the ROOT attempt, and a failed ROOT attempt reaches the existing tracked-tree copy SystemExit. snapshot_tracked keeps its signature and raise sites, and the snapshot input set, byte copies, and positive gates are unchanged.
 
 ## req-46
-status: accepted
+status: verified
 source: 2026-11-14-ci-gate-snapshot-lifecycle
 
 Every constructed candidate TemporaryDirectory in section 4 is cleaned on every exit path: the OSError retry path, a SystemExit raised by snapshot_tracked, and any other BaseException. The abort keeps its original exception, message, and nonzero exit; the fix closes only the leaked tempdir. Cleanup failure warns with the existing snapshot cleanup message and never masks the abort or flips a green verdict.
 
 ## req-47
-status: accepted
+status: verified
 source: 2026-11-14-ci-gate-snapshot-lifecycle
 
 Change surface is closed. Only the section 4 snapshot block in tooling/test_ci_gate.py changes, plus one abort-path check as an assert-based section guarded by __name__ == "__main__" and the exact flag --self-check-snapshot-cleanup. snapshot_tracked, the positive-run try/finally block, all parity pins, tooling/check_release.py, .github/workflows/validate.yml, content packs, and release-gate policy stay unchanged.
