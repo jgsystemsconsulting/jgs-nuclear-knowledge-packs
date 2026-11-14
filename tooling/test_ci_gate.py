@@ -850,9 +850,7 @@ def _self_check_snapshot_cleanup() -> int:
                     try:
                         candidate.cleanup()
                     except OSError:
-                        print(
-                            f"warning: snapshot cleanup failed: {candidate.name}"
-                        )
+                        print(f"warning: snapshot cleanup failed: {candidate.name}")
         if snapshot_tmp is None or snapshot_root is None:
             raise SystemExit(f"snapshot: tracked-tree copy failed: {last_error}")
         return snapshot_tmp, snapshot_root
