@@ -284,31 +284,31 @@ source: 2026-11-14-ci-gate-snapshot-lifecycle
 Change surface is closed. Only the section 4 snapshot block in tooling/test_ci_gate.py changes, plus one abort-path check as an assert-based section guarded by __name__ == "__main__" and the exact flag --self-check-snapshot-cleanup. snapshot_tracked, the positive-run try/finally block, all parity pins, tooling/check_release.py, .github/workflows/validate.yml, content packs, and release-gate policy stay unchanged.
 
 ## req-48
-status: accepted
+status: verified
 source: 2026-11-14-gate-grep-discipline
 
 Every gate grep in a superpowers plan, test plan, task brief, or wave proof written after this run uses one of three approved forms: an anchored literal with no alternation (for example a deleted-row check anchored at line start), grep -E when any alternation or grouped pattern is needed, or grep -F for a fixed string. A plain BRE pattern never carries a backslash-pipe alternation. A pattern whose first alternation branch is empty matches every line and is banned outright; a leading anchor narrows that match but still leaves the pattern over-broad, as the wave1-sequence-order-fix Step 3 dependency-order pattern shows against rows B-01 through P-02. A gate whose pass condition is an exit code or an exact count states that expectation as one runnable command line in the plan text, not as prose alone.
 
 ## req-49
-status: accepted
+status: verified
 source: 2026-11-14-gate-grep-discipline
 
 A negative-control grep, meaning a grep whose pass is exit 1, no output, or a count of 0, is scoped to the edited line range of the file under edit and never run file-wide. This closes IVL A1 of wave1-sequence-order-fix, where a file-wide marker grep matched pre-existing legend text and made an Expected 0 unachievable on a correct edit. The scope is the line list or line range the task edits, reached by a sed line-range pipe or a diff-range grep, and the plan names that range next to the gate. A positive-control grep, whose pass is exit 0 with named lines, prints the lines it matched so a reviewer can see which lines carried the proof.
 
 ## req-50
-status: accepted
+status: verified
 source: 2026-11-14-gate-grep-discipline
 
 Red-state and pre-edit gate patterns are taken from the source file verbatim, never paraphrased from a header, row label, or plan sentence. This closes FCL C1 of deferred-pin-licence-gap, where a mandatory pre-edit gate grepped a concatenated label-plus-date string that appears nowhere in the research file because the date is a bare cell under a header, so the gate always failed on a correct red state. In the fixed form the gate greps the row id to print the row, then greps the value on that printed line, so every pattern is a substring of the source line the gate claims to check. A gate that cannot match a correct pre-edit state is an authoring defect caught at plan review, not an execution stop.
 
 ## req-51
-status: accepted
+status: verified
 source: 2026-11-14-gate-grep-discipline
 
 Each fixed or newly authored gate grep carries one negative-control smoke: a printf fixture fed to the exact grep flags and pattern from the plan, with one line that must match and one line that must not. Pass is exit 0 with the must-match line printed and the must-not line absent. A second run on a fixture holding only the must-not line exits 1 with no output. The smoke commands and both exit codes are recorded in the plan task or the wave triage log next to the gate they prove. A gate grep with no recorded smoke is unfinished authoring and does not pass plan review.
 
 ## req-52
-status: accepted
+status: verified
 source: 2026-11-14-gate-grep-discipline
 
 Change surface is closed. This run writes the gate-grep authoring rule once, as a Gate greps subsection under Validation in docs/PACK-SPEC.md, and corrects the known-bad gate command still present in an executed plan artifact that a re-review can re-read: the Step 3 dependency-order grep, with an edited-range boundary stated on the marker count beside it, in docs/superpowers/plans/2026-11-10-wave1-sequence-order-fix.md. Other executed plan text, wave EXECUTED files, triage logs quoting the old patterns as evidence, and gates already fixed at review in signpost-r01-c03-fold and deferred-pin-licence-gap are not rewritten. No content pack body, no tooling/test_ci_gate.py runtime, no tooling/check_release.py logic, no .github/workflows/validate.yml heredoc, and no docs/PACK-BACKLOG.md row changes. The rule text passes tooling/check_release.py, because docs/PACK-SPEC.md is a maintained doc scanned by the release gate.
