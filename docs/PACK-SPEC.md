@@ -116,3 +116,15 @@ Checks: required files present, frontmatter valid, every chapter link resolves,
 `PACK.yaml` mandatory fields filled, and `license_tier ∈ {1,2,3}`. Run this script
 locally on every pack before merge. CI (`.github/workflows/validate.yml`) runs
 self-contained inline twin gates and does **not** execute `validate_pack.py`.
+
+### Gate greps
+
+A gate grep is a grep whose pass condition is an exit code or an exact count stated as one runnable command line in the plan text. Every gate grep in a plan, test plan, task brief, or wave proof uses one of three approved forms: an anchored literal with no alternation for a single fixed anchor, grep -E when any alternation or grouped pattern is needed, or grep -F for a fixed string. A plain BRE pattern never carries a backslash-pipe alternation, and a pattern with an empty first alternation branch matches every line; both forms are banned in gate greps.
+
+A negative-control grep, meaning a grep whose pass is exit 1, no output, or a count of 0, runs against the edited line range only, reached by a sed line-range pipe or a diff-range grep, and the plan names that range next to the gate. A file-wide count is invalid where legend or history text can pre-contain the marker. A positive-control grep prints the lines it matched so a reviewer can see which lines carried the proof.
+
+Red-state and pre-edit gate patterns are substrings of the source line they check, taken verbatim and never paraphrased from a header, row label, or plan sentence. Where a table splits label and value across cells, grep the row id to print the row, then count the value on that printed line. The deferred-pin-licence-gap plan Gate 2 is the worked example of that shape; the signpost-r01-c03-fold deleted-row check is the worked example of the anchored literal.
+
+Each gate grep records two printf smoke runs beside the gate, one must-match fixture and one must-not fixture, with both exit codes. Pass is exit 0 with the must-match line printed and the must-not line absent, and exit 1 with no output on the must-not line alone. A gate grep with no recorded smoke is unfinished authoring.
+
+This criterion binds at plan ARL review, plan FCL review, and SDD brief extraction: every gate grep matches an approved form, every negative control is scoped to the edited range, every red-state pattern is a substring of its source line, and every gate grep has a recorded smoke.
