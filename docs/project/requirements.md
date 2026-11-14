@@ -240,3 +240,45 @@ status: verified
 source: 2026-11-13-nrc-hsi-nureg-0700
 
 Content is synthesized guideline orientation, architectural categorization, and review principles from NUREG-0700 Revision 4 pin facts (January 2026, ML26022A094) and the closed statement list in spec 2026-11-13-nrc-hsi-nureg-0700 only. The pack does not reproduce the 1000+ individual guideline items, does not state individual guideline numbers or guideline wording as read, and does not reproduce numerical anthropometric tables or numeric display, reach, viewing, lighting, or acoustic design values. Zero quotations; verbatim excerpts capped at two sentences by licence policy and none used; no source-material URLs in shippable files. NUREG-0800 SRP Chapter 18 and NUREG-0711 Rev 3 are named at relationship and orientation depth only; RG 1.97 accident monitoring criteria stay owned by the live accident monitoring pack and this pack covers HSI display and interaction design review only. Neighbour packs named in prose only, never slug-linked. Not legal, licensing, HFE review, or control room design advice; not a plant-specific HSI design evaluation, usability finding, or Chapter 18 review verdict for any real plant. Advice requests refused.
+
+## req-41
+status: proposed
+source: 2026-11-14-safety-pin-sweep
+
+Pin records are written into the primary sources cells of docs/PACK-BACKLOG.md rows E-01, E-02, I-01, and I-02 only, clearing VERIFY for the pinned sources. E-01 records RG 1.203, Transient and Accident Analysis Methods, Rev 0, December 2005, ML053500170, verified FR-first via Federal Register notice E6-1774, 71 FR 6794 (2006-02-09). E-02 records NUREG-0800 Chapter 15, Transient and Accident Analysis, at the March 2007 section-wise baseline, anchored on Section 15.0 Rev 3, March 2007, ML070710376, with Table of Contents Rev 6, ML070810350, Section 15.0.2 Rev 0, March 2007, ML070820123, and no Federal Register package notice found. I-01 records RG 1.208, A Performance-Based Approach to Define the Site-Specific Earthquake Ground Motion, Rev 0, March 2007, ML070310619, with no Federal Register issuance notice found and the ADAMS lookup date recorded. I-02 records RG 1.60, Design Response Spectra for Seismic Design of Nuclear Power Plants, Rev 2, July 2014, ML13210A432, verified FR-first via Federal Register notice 2014-16297, 79 FR 40795 (2014-07-14), plus the proposed core family pins RG 1.61 Rev 2 ML23284A272, RG 1.92 Rev 3 ML12220A043, RG 1.122 Rev 1 ML003739367, and RG 1.132 Rev 3 ML21298A054, with RG 1.208 cross-referenced from I-01. Row statuses stay idea, Counts are unchanged, and no Federal Register, ADAMS, or NRC listing URL is stored in docs/PACK-BACKLOG.md.
+
+## req-42
+status: proposed
+source: 2026-11-14-safety-pin-sweep
+
+A live NRC listing that resolves at execution and conflicts with an expected pin value on title, revision, document date, or ML accession number stops work on that source for maintainer re-vetting; the row's other sources proceed. The executor records the discrepancy and the lookup date in that row, writes no pin for that source, and leaves VERIFY uncleared for it. When neither the Federal Register notice nor the ADAMS lookup confirms all four fields, no partial pin is recorded and packaging for the affected pack does not proceed. Draft accessions are never pinned as final: DG-1146 ML063030291 is not RG 1.208 final, DG-1462 is a pending RG 1.208 draft revision, and draft Section 15.0 Rev 4 ML22319A149 is not the final Chapter 15 baseline. RG 1.165 is withdrawn and excluded because RG 1.208 replaced it. RG 1.100 and RG 1.138 stay unpinned candidates in this sweep because this run pulled no ML accession number for either; either guide enters the RG 1.60 family as a cleared source only after a later run pins all four fields.
+
+## req-43
+status: proposed
+source: 2026-11-14-safety-currency-split-guard
+
+Three binding decisions from the 2026-11-14 size probe and currency checks are recorded in the docs/PACK-BACKLOG.md rows, with no pin record and no row status flip. E-02 records the Chapter 15 split decision: E-02 ships as the 15.0 overview pack on the methods and radiological spine (Sections 15.0, 15.0.1, 15.0.2, and 15.0.3), and the event-class packs on Sections 15.1 to 15.8 (with 15.9 optional and BWR only) are deferred to future backlog rows, because the chapter listing carries 37 section rows and roughly 280 partially fetched pages with the largest groups at 15.4 then 15.6 then 15.2. I-01 records the RG 1.208 currency verdict: Rev 0, March 2007, ML070310619 remains the final guide, the latest periodic review on the live listing is the 2021 review recommending Revise with no periodic review after 2021, and DG-1462 (ML25259A323, draft Rev 1 path) and DG-1471 (ML25349B314, Draft Rev 2) are pending drafts only. I-02 records the verified RG 1.60 family set: core guides 1.60, 1.61, 1.92, 1.122, and 1.132 with 1.208 cross-referenced from I-01, RG 1.165 withdrawn and excluded, and RG 1.100 and RG 1.138 left as unpinned candidates outside the binding set until a later run pins all four fields for either guide. The P2 body build follows the split decision and the P4 build uses the verified set. Row statuses stay idea, Counts stay unchanged, and no listing, Federal Register, or ADAMS URL is stored in docs/PACK-BACKLOG.md.
+
+## req-44
+status: proposed
+source: 2026-11-14-safety-currency-split-guard
+
+Change surface is closed. Only the E-02, I-01, and I-02 rows at docs/PACK-BACKLOG.md:218, 258, and 259 change, and each edit stays inside the row's primary sources cell as a decision note appended after any pin note the separate pin sweep writes, with one exception: the I-01 note replaces that row's "periodic reviews noted" phrase in place rather than appending, and no other part of that cell changes; all other notes append. No pack body, pin record, catalogue entry, routing row, classification assignment, row status, Counts value, chapter sketch, wave sequence item, SOURCE-VETTING line, or tooling file changes. Draft material is never recorded as current: DG-1462 ML25259A323 and DG-1471 ML25349B314 stay labelled pending drafts, draft Section 15.0 Rev 4 ML22319A149 stays labelled draft above the final Rev 3 baseline, and RG 1.100 and RG 1.138 stay labelled unpinned candidates. A resolving live listing at execution that conflicts with a recorded decision fact (Chapter 15 row structure or baseline, RG 1.208 final revision or periodic review state, or RG 1.60 family membership) stops that row's edit for maintainer re-vetting per req-31; the executor records the discrepancy and the lookup date in the row and writes no decision note for that row. Akamai 403 responses to bare fetches are a channel outcome only, never a content verdict, and never justify rewriting a decision from memory.
+
+## req-45
+status: accepted
+source: 2026-11-14-ci-gate-snapshot-lifecycle
+
+In tooling/test_ci_gate.py main() section 4, construction of each retry candidate TemporaryDirectory happens inside the attempt try-block. A creation OSError records last_error and falls through to the ROOT attempt, and a failed ROOT attempt reaches the existing tracked-tree copy SystemExit. snapshot_tracked keeps its signature and raise sites, and the snapshot input set, byte copies, and positive gates are unchanged.
+
+## req-46
+status: accepted
+source: 2026-11-14-ci-gate-snapshot-lifecycle
+
+Every constructed candidate TemporaryDirectory in section 4 is cleaned on every exit path: the OSError retry path, a SystemExit raised by snapshot_tracked, and any other BaseException. The abort keeps its original exception, message, and nonzero exit; the fix closes only the leaked tempdir. Cleanup failure warns with the existing snapshot cleanup message and never masks the abort or flips a green verdict.
+
+## req-47
+status: accepted
+source: 2026-11-14-ci-gate-snapshot-lifecycle
+
+Change surface is closed. Only the section 4 snapshot block in tooling/test_ci_gate.py changes, plus one abort-path check as an assert-based section guarded by __name__ == "__main__" and the exact flag --self-check-snapshot-cleanup. snapshot_tracked, the positive-run try/finally block, all parity pins, tooling/check_release.py, .github/workflows/validate.yml, content packs, and release-gate policy stay unchanged.
