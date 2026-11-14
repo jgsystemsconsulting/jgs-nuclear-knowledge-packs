@@ -128,3 +128,15 @@ Red-state and pre-edit gate patterns are substrings of the source line they chec
 Each gate grep records two printf smoke runs beside the gate, one must-match fixture and one must-not fixture, with both exit codes. Pass is exit 0 with the must-match line printed and the must-not line absent, and exit 1 with no output on the must-not line alone. A gate grep with no recorded smoke is unfinished authoring.
 
 This criterion binds at plan ARL review, plan FCL review, and SDD brief extraction: every gate grep matches an approved form, every negative control is scoped to the edited range, every red-state pattern is a substring of its source line, and every gate grep has a recorded smoke.
+
+### Brief fidelity
+
+Every proof command in a plan, test plan, or task brief that runs after the implementer commits targets committed state by explicit range: `git diff BASE..HEAD`, `git diff --stat BASE..HEAD`, or `git log BASE..HEAD`, where BASE is the HEAD recorded before the task was dispatched. Test plans count as plan text under this rule. A bare `git diff` against the worktree appears only in a step that runs before that task commit step, and the step order in the plan makes that placement visible. `git status` output proves only that no uncommitted bytes remain and never stands in for scope proof. `HEAD~1` is never the range base. A scope proof that prints nothing because the bytes already committed is an authoring defect caught at plan review, not an execution pass.
+
+Where a plan defers one commit to its final task, pre-commit proof names its form (`git diff` for unstaged bytes, `git diff --cached` for staged bytes) and post-commit proof uses the range form above.
+
+Every proof or gate command block in a plan task ships as a fenced multi-line block with one command per line, using backslash continuation where one command wraps. No proof-block line carries a chained command line longer than 300 characters; a long grep chain is written as separate lines or a continued line, never as one long single-line chain. The 300-character budget exists because a proof line over a display or diff-review width cannot be compared by eye at review, so the budget bounds what a reviewer must eyeball. The block in the plan is canonical: the brief an executor reads carries the same bytes, and no step in brief extraction, dispatch, or reporting shortens, wraps, or paraphrases a command line.
+
+Before dispatch, the controller confirms the brief contains the first and last nonblank lines of the task section verbatim, contains every proof-block line verbatim, and contains no line from the next task. A brief that fails any of the three checks is regenerated from corrected plan text; the executor never runs a shortened command.
+
+This criterion binds at plan ARL review, plan FCL review, and SDD brief extraction, beside the Gate greps criterion: every post-commit proof uses the range form, every proof block is canonical multi-line within the line budget, and every brief passes the three-part fidelity check.
