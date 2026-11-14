@@ -312,3 +312,27 @@ status: verified
 source: 2026-11-14-gate-grep-discipline
 
 Change surface is closed. This run writes the gate-grep authoring rule once, as a Gate greps subsection under Validation in docs/PACK-SPEC.md, and corrects the known-bad gate command still present in an executed plan artifact that a re-review can re-read: the Step 3 dependency-order grep, with an edited-range boundary stated on the marker count beside it, in docs/superpowers/plans/2026-11-10-wave1-sequence-order-fix.md. Other executed plan text, wave EXECUTED files, triage logs quoting the old patterns as evidence, and gates already fixed at review in signpost-r01-c03-fold and deferred-pin-licence-gap are not rewritten. No content pack body, no tooling/test_ci_gate.py runtime, no tooling/check_release.py logic, no .github/workflows/validate.yml heredoc, and no docs/PACK-BACKLOG.md row changes. The rule text passes tooling/check_release.py, because docs/PACK-SPEC.md is a maintained doc scanned by the release gate.
+
+## req-53
+status: accepted
+source: 2026-11-14-sdd-brief-fidelity
+
+Every proof command in a superpowers plan, test plan, or task brief written after this run that runs after the implementer commits targets committed state by explicit range: git diff BASE..HEAD, git diff --stat BASE..HEAD, or git log BASE..HEAD, where BASE is the HEAD recorded before the task was dispatched. A bare git diff against the worktree appears only in a step that runs before that task commit step, and the step order in the plan makes that placement visible. In docs-only runs with one deferred commit, post-commit proof uses the same range form and pre-commit proof names its form, git diff for unstaged bytes or git diff --cached for staged bytes. git status output proves only that no uncommitted bytes remain; it never stands in for scope proof. HEAD~1 is never the range base. A scope proof that prints nothing because the bytes already committed is an authoring defect caught at plan review, not an execution pass.
+
+## req-54
+status: accepted
+source: 2026-11-14-sdd-brief-fidelity
+
+Every proof or gate command block in a plan task ships as a fenced multi-line block with one command per line, using backslash continuation where one command wraps. No proof-block line carries a chained command line longer than 300 characters; a long grep chain is written as separate lines or a continued line, never as one long single-line chain. The block in the plan is canonical: the brief an executor reads carries the same bytes, and no step in brief extraction, dispatch, or reporting shortens, wraps, or paraphrases a command line. At brief extraction the controller confirms fidelity before dispatch: the brief contains the first and last nonblank lines of the task section verbatim, contains every proof-block line verbatim, and contains no line from the next task. A brief that fails any of the three checks is regenerated from corrected plan text; the executor never runs a shortened command.
+
+## req-55
+status: accepted
+source: 2026-11-14-sdd-brief-fidelity
+
+The task-brief extractor script gains two guards and no other behavior change. First, when extraction ends while still inside a code fence, the script exits nonzero with a message naming the unclosed fence instead of writing a usable brief, because fence parity is the one place extraction can silently cut a task short or swallow the next one. Second, the wrote line reports the brief byte count beside the line count so a shortened brief is visible at dispatch. For every plan whose task sections have balanced fences, extracted bytes are identical before and after the patch. The same patch lands in all three installed copies of the script (the zcode, agents, and claude skill trees), the three copies stay byte-identical, and pre-patch and post-patch hashes are recorded in the execution record. The implementer and reviewer prompt templates and the skill body do not change.
+
+## req-56
+status: accepted
+source: 2026-11-14-sdd-brief-fidelity
+
+Change surface is closed. This run writes one Brief fidelity subsection under Validation in docs/PACK-SPEC.md, patches the task-brief script in its three installed copies, and records the regression fixture runs and the per-task commit worked example in the execution record. No content pack body, no tooling runtime, no CI workflow, no docs/PACK-BACKLOG.md row, no prompt template, no review-package script, and no executed plan or test plan changes. Executor commit cadence does not change: per-task commits for product code and plan-deferred commits for docs-only runs both stand, and review methodology does not change. The subsection text passes tooling/check_release.py, because docs/PACK-SPEC.md is a maintained doc scanned by the release gate. Gate grep pattern rules stay owned by the gate-grep-discipline run; this run binds proof target state and command-block shape only.
