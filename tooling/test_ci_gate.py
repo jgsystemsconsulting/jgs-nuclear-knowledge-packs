@@ -783,19 +783,26 @@ def main() -> int:
     snapshot_root = None
     last_error: OSError | None = None
     for attempt_dir in (None, ROOT):
-        candidate = tempfile.TemporaryDirectory(dir=attempt_dir)
+        candidate = None
         try:
-            snapshot_tracked(ROOT, Path(candidate.name))
+            candidate = tempfile.TemporaryDirectory(dir=attempt_dir)
+            try:
+                snapshot_tracked(ROOT, Path(candidate.name))
+            except OSError as exc:
+                last_error = exc
+                continue
+            snapshot_tmp = candidate
+            candidate = None
+            snapshot_root = Path(snapshot_tmp.name)
+            break
         except OSError as exc:
             last_error = exc
-            try:
-                candidate.cleanup()
-            except OSError:
-                print(f"warning: snapshot cleanup failed: {candidate.name}")
-            continue
-        snapshot_tmp = candidate
-        snapshot_root = Path(candidate.name)
-        break
+        finally:
+            if candidate is not None:
+                try:
+                    candidate.cleanup()
+                except OSError:
+                    print(f"warning: snapshot cleanup failed: {candidate.name}")
     if snapshot_tmp is None or snapshot_root is None:
         raise SystemExit(f"snapshot: tracked-tree copy failed: {last_error}")
     try:
@@ -818,5 +825,132 @@ def main() -> int:
     return 0
 
 
+def _self_check_snapshot_cleanup() -> int:
+    def run_loop(factory, snapshot_callable):
+        snapshot_tmp = None
+        snapshot_root = None
+        last_error: OSError | None = None
+        for attempt_dir in (None, ROOT):
+            candidate = None
+            try:
+                candidate = factory(dir=attempt_dir)
+                try:
+                    snapshot_callable(ROOT, Path(candidate.name))
+                except OSError as exc:
+                    last_error = exc
+                    continue
+                snapshot_tmp = candidate
+                candidate = None
+                snapshot_root = Path(snapshot_tmp.name)
+                break
+            except OSError as exc:
+                last_error = exc
+            finally:
+                if candidate is not None:
+                    try:
+                        candidate.cleanup()
+                    except OSError:
+                        print(
+                            f"warning: snapshot cleanup failed: {candidate.name}"
+                        )
+        if snapshot_tmp is None or snapshot_root is None:
+            raise SystemExit(f"snapshot: tracked-tree copy failed: {last_error}")
+        return snapshot_tmp, snapshot_root
+
+    def write_probe_file(root, dest):
+        (dest / "probe.txt").write_text("ok\n", encoding="utf-8")
+
+    # Case A: construction OSError on the first attempt falls through to the
+    # second attempt, and the accepted candidate survives the loop.
+    calls_a = []
+    made_a = []
+
+    def factory_a(dir=None):
+        calls_a.append(dir)
+        if len(calls_a) == 1:
+            raise OSError("case A construction failure")
+        candidate = tempfile.TemporaryDirectory()
+        made_a.append(candidate.name)
+        return candidate
+
+    snapshot_tmp, snapshot_root = run_loop(factory_a, write_probe_file)
+    assert len(calls_a) == 2, f"case A: attempt count {len(calls_a)}"
+    assert snapshot_tmp is not None, "case A: snapshot_tmp is None"
+    assert (snapshot_root / "probe.txt").is_file(), "case A: probe file missing"
+    assert made_a == [str(snapshot_root)], f"case A: made {made_a}"
+    snapshot_tmp.cleanup()
+    assert not snapshot_root.exists(), "case A: accepted dir survives cleanup"
+
+    # Case B: SystemExit from the snapshot call propagates unchanged and the
+    # candidate is removed. Exactly one candidate is constructed.
+    made_b = []
+
+    def factory_b(dir=None):
+        candidate = tempfile.TemporaryDirectory()
+        made_b.append(candidate.name)
+        return candidate
+
+    def abort_b(root, dest):
+        raise SystemExit("sentinel-snapshot-abort")
+
+    try:
+        run_loop(factory_b, abort_b)
+    except SystemExit as exc:
+        assert str(exc) == "sentinel-snapshot-abort", f"case B: {exc!r}"
+    else:
+        raise AssertionError("case B: SystemExit did not propagate")
+    assert len(made_b) == 1, f"case B: constructed {len(made_b)}"
+    assert not Path(made_b[0]).exists(), "case B: candidate leaked"
+
+    # Case C: KeyboardInterrupt propagates and the candidate is removed.
+    made_c = []
+
+    def factory_c(dir=None):
+        candidate = tempfile.TemporaryDirectory()
+        made_c.append(candidate.name)
+        return candidate
+
+    def abort_c(root, dest):
+        raise KeyboardInterrupt
+
+    try:
+        run_loop(factory_c, abort_c)
+    except KeyboardInterrupt:
+        pass
+    else:
+        raise AssertionError("case C: KeyboardInterrupt did not propagate")
+    assert len(made_c) == 1, f"case C: constructed {len(made_c)}"
+    assert not Path(made_c[0]).exists(), "case C: candidate leaked"
+
+    # Case D: copy OSError on the first attempt cleans that candidate and
+    # retries; the second candidate is accepted with its file present.
+    made_d = []
+    calls_d = []
+
+    def factory_d(dir=None):
+        candidate = tempfile.TemporaryDirectory()
+        made_d.append(candidate.name)
+        return candidate
+
+    def snapshot_d(root, dest):
+        calls_d.append(dest)
+        if len(calls_d) == 1:
+            raise PermissionError("case D copy failure")
+        write_probe_file(root, dest)
+
+    snapshot_tmp, snapshot_root = run_loop(factory_d, snapshot_d)
+    assert len(made_d) == 2, f"case D: constructed {len(made_d)}"
+    assert not Path(made_d[0]).exists(), "case D: first candidate leaked"
+    assert made_d[1] == str(snapshot_root), f"case D: made {made_d}"
+    assert (snapshot_root / "probe.txt").is_file(), "case D: probe file missing"
+    snapshot_tmp.cleanup()
+    assert not snapshot_root.exists(), "case D: accepted dir survives cleanup"
+
+    print("snapshot-cleanup self-check: OK")
+    return 0
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--self-check-snapshot-cleanup":
+        raise SystemExit(_self_check_snapshot_cleanup())
     raise SystemExit(main())
