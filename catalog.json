@@ -4,7 +4,7 @@
   "sector_slug": "nuclear",
   "scope": "Nuclear",
   "version": "0.3.0",
-  "updated": "2026-11-13",
+  "updated": "2026-11-15",
   "packs": [
     {
       "slug": "nrc-nuclear",
@@ -149,7 +149,8 @@
       "chapters": 7,
       "status": "live"
     },
-    {"slug":"nrc-hsi-nureg-0700","title":"NRC NUREG-0700 Revision 4 Human-System Interface Design Review Guidelines (HSI design review orientation)","publisher":"U.S. Nuclear Regulatory Commission (NUREG-0700); reconstructed by JG Systems Consulting Ltd","source_version":"NUREG-0700 Revision 4, January 2026, ML26022A094","license":"Public Domain (US Government work, 17 U.S.C. 105)","license_tier":1,"commercial_use":true,"chapters":7,"status":"live"}
+    {"slug":"nrc-hsi-nureg-0700","title":"NRC NUREG-0700 Revision 4 Human-System Interface Design Review Guidelines (HSI design review orientation)","publisher":"U.S. Nuclear Regulatory Commission (NUREG-0700); reconstructed by JG Systems Consulting Ltd","source_version":"NUREG-0700 Revision 4, January 2026, ML26022A094","license":"Public Domain (US Government work, 17 U.S.C. 105)","license_tier":1,"commercial_use":true,"chapters":7,"status":"live"},
+    {"slug": "nrc-part21-defect-reporting", "title": "10 CFR Part 21 Reporting of Defects and Noncompliance and RG 1.234 Rev 1 (defect evaluation and reporting orientation)", "publisher": "U.S. Government (eCFR; RG 1.234, U.S. Nuclear Regulatory Commission); reconstructed by JG Systems Consulting Ltd", "source_version": "10 CFR Part 21; RG 1.234 Rev 1 (Mar 2024, ML24038A311); eCFR pin-check 2026-11-15", "license": "Public Domain (US Government work, 17 U.S.C. 105)", "license_tier": 1, "commercial_use": true, "chapters": 7, "status": "live"}
   ],
   "planned": []
 }

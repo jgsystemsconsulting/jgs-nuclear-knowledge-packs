@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "map_version": "0.1.0",
-  "generated_on": "2026-11-13",
+  "generated_on": "2026-11-15",
   "rules_of_construction": [
     "Every chapter in every pack under packs/<slug>/chapters/ is assigned to exactly one capability cluster (best fit).",
     "Cross-cutting chapters carry a remark noting the strong secondary fit.",
@@ -796,6 +796,60 @@
       "pack": "nrc-hsi-nureg-0700",
       "chapter": "cheatsheet.md",
       "cluster": "Human Factors & HSI",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch01-part21-purpose-scope-and-regulatory-foundation.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch02-definitions-21-3-defect-deviation-and-dedication.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch03-evaluation-and-notification-21-21.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch04-procurement-documents-21-31-and-supplier-flow-down.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch05-rg-1-234-rev1-role-and-revision-history.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch06-posting-inspections-and-records.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch07-enforcement-interfaces-and-limits.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "cheatsheet.md",
+      "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
     }
   ]

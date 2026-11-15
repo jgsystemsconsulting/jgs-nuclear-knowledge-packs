@@ -144,11 +144,15 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | Automation and operator interaction | automation HSI, mode awareness, user-interface interaction HSI, degraded HSI conditions | `nrc-hsi-nureg-0700` |
 | Computer-based procedures | computer-based procedures, CBP HSI, electronic procedures control room | `nrc-hsi-nureg-0700` |
 | Workstation and workplace design | control room workstation design, workplace design HFE, local control stations HSI, control room environment design | `nrc-hsi-nureg-0700` |
+| Part 21 defect reporting | 10 CFR Part 21, Part 21 reporting, reporting of defects and noncompliance, RG 1.234 | `nrc-part21-defect-reporting` |
+| Part 21 evaluation and notification | 21.21 evaluation, Part 21 defect evaluation, Part 21 notification, deviation evaluation Part 21 | `nrc-part21-defect-reporting` |
+| Part 21 definitions | 21.3 definitions, basic component Part 21, substantial safety hazard Part 21, defect deviation Part 21 | `nrc-part21-defect-reporting` |
+| Part 21 procurement and dedication | 21.31 procurement documents, Part 21 procurement, Part 21 dedication, supplier flow-down Part 21 | `nrc-part21-defect-reporting` |
 
 ### Agency contexts
 | Agency | Keywords | Packs |
 |---|---|---|
-| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700` |
+| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting` |
 
 ### Deliverables
 | Deliverable | Keywords | Draft | Review | Verify |
@@ -170,6 +174,7 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | Non-LWR licensing basis methodology question list | RG 1.233 question list, LMP methodology questions, TICAP question list | `nrc-non-lwr-ticap-rg-1-233` | `nrc-non-lwr-ticap-rg-1-233` | `nrc-non-lwr-ticap-rg-1-233` |
 | Fire protection program question list | RG 1.189 question list, fire protection questions, post-fire safe shutdown questions | `nrc-fire-rg-1-189` | `nrc-fire-rg-1-189` | `nrc-fire-rg-1-189` |
 | HSI design review question list | NUREG-0700 question list, HSI design review questions, control room display and alarm questions | `nrc-hsi-nureg-0700` | `nrc-hsi-nureg-0700` | `nrc-hsi-nureg-0700` |
+| Part 21 defect reporting question list | Part 21 question list, RG 1.234 questions, defect reporting questions | `nrc-part21-defect-reporting` | `nrc-part21-defect-reporting` | `nrc-part21-defect-reporting` |
 
 ### Licences
 | Pack | Licence |
@@ -204,8 +209,8 @@ noted and skipped; if none remain, fall back to route-only.
 - Deliverable stage chains come only from Deliverables rows; empty cells skip that stage.
 - `/nuclear` never overwrites an existing file without a yes at a gate.
 - **Sector charter.** Catalogue covers civilian nuclear power plant digital I&C
-software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, and human factors and HSI design review orientation under live packs
-(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`) plus name-only
+software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, and Part 21 duty orientation under live packs
+(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`) plus name-only
   standards signposts. It is not a general nuclear engineering library.
 - **Never route or invent content for:** nuclear weapons or weapons-design
   physics; classified, export-controlled, or safeguards-sensitive material

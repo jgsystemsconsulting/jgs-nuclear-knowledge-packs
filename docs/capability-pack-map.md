@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 52 |
+| 3. Regulatory Framework & Staff Review | 61 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 16 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **128** |
+| **Total** | **137** |
 
 ## 1. Life Cycle & Requirements
 
@@ -100,6 +100,15 @@ Rules of construction:
 | nrc-non-lwr-ticap-rg-1-233 | ch07-cross-pack-neighbours-and-limits-ticap.md | Neighbours and limits: sibling packs named in prose only, not-advice closer |
 | nrc-non-lwr-ticap-rg-1-233 | glossary.md (support file) | Terms the RG 1.233 pack uses, synthesized from the covered orientation notes |
 | nrc-non-lwr-ticap-rg-1-233 | cheatsheet.md (support file) | Which chapter owns a non-LWR licensing basis methodology question, the pin rule, and not-advice limits |
+| nrc-part21-defect-reporting | ch01-part21-purpose-scope-and-regulatory-foundation.md | Part 21 purpose, scope, and regulatory foundation from 21.1 and 21.2 with both pins |
+| nrc-part21-defect-reporting | ch02-definitions-21-3-defect-deviation-and-dedication.md | 21.3 definitions vocabulary with the defect and deviation distinction |
+| nrc-part21-defect-reporting | ch03-evaluation-and-notification-21-21.md | 21.21 evaluation and notification duty flow |
+| nrc-part21-defect-reporting | ch04-procurement-documents-21-31-and-supplier-flow-down.md | 21.31 procurement documents and supplier flow-down with dedication as the 21.3 acceptance process |
+| nrc-part21-defect-reporting | ch05-rg-1-234-rev1-role-and-revision-history.md | RG 1.234 Rev 1 role and revision history from pin facts only |
+| nrc-part21-defect-reporting | ch06-posting-inspections-and-records.md | 21.6 posting, 21.41 inspections, and 21.51 records duty classes |
+| nrc-part21-defect-reporting | ch07-enforcement-interfaces-and-limits.md | 21.61 and 21.62 enforcement categories with interfaces named in prose and pack limits |
+| nrc-part21-defect-reporting | glossary.md (support file) | Synthesized definitions keyed to chapters |
+| nrc-part21-defect-reporting | cheatsheet.md (support file) | Chapter ownership, pin rules, section map, thin classes, and honest fallback wording |
 
 ## 4. Quality Assurance Criteria
 

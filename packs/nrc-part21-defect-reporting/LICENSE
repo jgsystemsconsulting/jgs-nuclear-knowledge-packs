@@ -1,0 +1,32 @@
+nrc-part21-defect-reporting pack: content licence
+===================================================
+
+This pack is derived from two United States Government sources:
+
+  (1) 10 CFR Part 21, Reporting of Defects and Noncompliance, eCFR text at
+      eCFR pin-check 2026-11-15 (title 10 current as of 2026-11-12).
+  (2) NRC Regulatory Guide 1.234, Evaluating Deviations and Reporting Defects
+      and Noncompliance, Rev 1, March 2024, ADAMS accession ML24038A311,
+      publisher U.S. Nuclear Regulatory Commission, verified via Federal
+      Register notice 2024-06392 (89 FR 20845-20846).
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1; see ../../docs/SOURCE-VETTING.md)
+No source-material download link is published.
+
+Both sources are works of the United States Government and are not subject to
+copyright protection in the United States. Regulatory guides are not
+copyrighted and NRC approval is not required to reproduce them. Anyone may
+reproduce, transform, and redistribute this pack content for any purpose
+including commercially, without permission and without attribution or
+share-alike obligation. Attribution to NRC is a courtesy (see repository
+NOTICE), not a legal obligation. NRC does not endorse this pack or its
+authors.
+
+Pack content is synthesized orientation keyed to the recorded pins. The guide
+PDF body was not captured. Verbatim excerpts are capped at two sentences by
+licence policy and none are used. These notes are not legal advice, are not a
+reportability or defect determination for any real item or facility, and carry
+no plant-specific licensing basis.
+
+NOTE: This licence governs the CONTENT of this pack and is independent of the
+repository's MIT licence (which covers tooling only; see ../../LICENSE).

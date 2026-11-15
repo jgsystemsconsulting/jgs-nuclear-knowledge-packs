@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "map_version": "0.1.0",
-  "generated_on": "2026-11-13",
+  "generated_on": "2026-11-15",
   "notes": [
     {
       "pack": "nrc-nuclear",
@@ -642,6 +642,51 @@
       "pack": "nrc-hsi-nureg-0700",
       "chapter": "cheatsheet.md",
       "note": "Which chapter owns an HSI design review question, the pin rule, and not-advice limits"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch01-part21-purpose-scope-and-regulatory-foundation.md",
+      "note": "Part 21 purpose, scope, and regulatory foundation from 21.1 and 21.2 with both pins"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch02-definitions-21-3-defect-deviation-and-dedication.md",
+      "note": "21.3 definitions vocabulary with the defect and deviation distinction"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch03-evaluation-and-notification-21-21.md",
+      "note": "21.21 evaluation and notification duty flow"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch04-procurement-documents-21-31-and-supplier-flow-down.md",
+      "note": "21.31 procurement documents and supplier flow-down with dedication as the 21.3 acceptance process"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch05-rg-1-234-rev1-role-and-revision-history.md",
+      "note": "RG 1.234 Rev 1 role and revision history from pin facts only"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch06-posting-inspections-and-records.md",
+      "note": "21.6 posting, 21.41 inspections, and 21.51 records duty classes"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "ch07-enforcement-interfaces-and-limits.md",
+      "note": "21.61 and 21.62 enforcement categories with interfaces named in prose and pack limits"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters"
+    },
+    {
+      "pack": "nrc-part21-defect-reporting",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter ownership, pin rules, section map, thin classes, and honest fallback wording"
     }
   ]
 }
