@@ -1,0 +1,25 @@
+slug: nrc-srp-intro-review-process
+title: "NUREG-0800 Introduction, Standard Review Plan Review Process (how staff use the SRP orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (NUREG-0800 Introduction); reconstructed by JG Systems Consulting Ltd"
+source_version: "NUREG-0800 Introduction, Revision 2, March 2007, ML070630046"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the NUREG-0800 Introduction (Rev 2, March 2007, ML070630046) pin facts confirmed via the live Cover, Table of Contents, and Introduction listing and ADAMS PDF cover metadata; no Federal Register issuance notice found for the March 2007 package; Introduction PDF body not captured for pack shipping; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-15"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105. Commercial use is
+  allowed. No attribution obligation and no share-alike obligation. NRC does
+  not endorse this pack. Notes are synthesized orientation from the pinned
+  Introduction (Rev 2, March 2007, ML070630046, confirmed via the live listing
+  and ADAMS cover metadata on 2026-11-15, with no Federal Register package
+  notice found), not copied wholesale. The Introduction PDF body was not
+  captured for pack shipping. The pack covers the Introduction document only
+  and ships no SRP chapter body text. Verbatim excerpts are capped at two
+  sentences by licence policy and none are used. These notes are not legal or
+  licensing advice, are not a staff review or deviation determination for any
+  real application, and carry no plant-specific licensing basis.

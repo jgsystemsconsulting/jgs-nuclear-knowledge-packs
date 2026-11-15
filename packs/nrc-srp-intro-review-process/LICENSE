@@ -1,0 +1,30 @@
+nrc-srp-intro-review-process pack: content licence
+===================================================
+
+This pack is derived from one United States Government source:
+
+  NUREG-0800, Standard Review Plan for the Review of Safety Analysis Reports
+  for Nuclear Power Plants (LWR Edition), Introduction, Revision 2,
+  March 2007, accession ML070630046, publisher U.S. Nuclear Regulatory
+  Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1; see ../../docs/SOURCE-VETTING.md)
+No source-material download link is published.
+
+The source is a work of the United States Government and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute for any purpose including commercially, without permission
+and without attribution or share-alike obligation. Attribution to NRC is a
+courtesy (see repository NOTICE), not a legal obligation. NRC does not
+endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded pin. The
+Introduction PDF body was not captured for pack shipping. The pack covers
+the Introduction document only and no SRP chapter or section text is
+packaged. Verbatim excerpts are capped at two sentences by licence policy
+and none are used. These notes are not legal or licensing advice, are not a
+staff review or deviation determination for any real application, and carry
+no plant-specific licensing basis.
+
+NOTE: This licence governs the CONTENT of this pack and is independent of the
+repository's MIT licence (which covers tooling only; see ../../LICENSE).

@@ -10,6 +10,7 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+- Add `nrc-srp-intro-review-process`: orientation notes on how staff use the SRP, synthesized from the NUREG-0800 Introduction (Rev 2, March 2007, ML070630046) pinned via the live listing (no Federal Register package notice found); synthesized how-staff-use-the-SRP orientation, Introduction only, no SRP chapter body text packaged; registration refreshed including EXPECTED_NOTES_COUNT 137 to 144 and Regulatory Framework & Staff Review 61 to 68; pre-1.0, no version bump.
 - Add `nrc-part21-defect-reporting`: orientation notes on 10 CFR Part 21 reporting of defects and noncompliance and RG 1.234 Rev 1, dual pin (10 CFR Part 21 eCFR pin-check 2026-11-15; RG 1.234 Rev 1 Mar 2024 ML24038A311 via FR 2024-06392); synthesized defect evaluation and reporting orientation, no reportability verdicts packaged; registration refreshed including EXPECTED_NOTES_COUNT 128 to 137 and Regulatory Framework & Staff Review 52 to 61; pre-1.0, no version bump.
 - Add `nrc-hsi-nureg-0700`: orientation notes on human-system interface design review, synthesized NRC NUREG-0700 Revision 4, January 2026, ML26022A094, verified via official NRC publication page; synthesized HSI design review orientation, no guideline items or numeric design values packaged; registration surfaces refreshed including EXPECTED_NOTES_COUNT 119 to 128 and new Human Factors and HSI cluster; pre-1.0, no version bump.
 

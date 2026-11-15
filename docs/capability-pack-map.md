@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 61 |
+| 3. Regulatory Framework & Staff Review | 68 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 16 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **137** |
+| **Total** | **144** |
 
 ## 1. Life Cycle & Requirements
 
@@ -109,6 +109,13 @@ Rules of construction:
 | nrc-part21-defect-reporting | ch07-enforcement-interfaces-and-limits.md | 21.61 and 21.62 enforcement categories with interfaces named in prose and pack limits |
 | nrc-part21-defect-reporting | glossary.md (support file) | Synthesized definitions keyed to chapters |
 | nrc-part21-defect-reporting | cheatsheet.md (support file) | Chapter ownership, pin rules, section map, thin classes, and honest fallback wording |
+| nrc-srp-intro-review-process | ch01-purpose-background-and-objectives-of-the-srp.md | SRP purpose, background timeline, and objectives with Part 50 and Part 52 review families named at orientation depth under the single Introduction pin |
+| nrc-srp-intro-review-process | ch02-scope-of-review-applications-and-amendments.md | Scope of review as an audit of applicant analysis with depth set up front, covering initial applications and amendments and naming scoping inputs once |
+| nrc-srp-intro-review-process | ch03-deviations-from-the-srp.md | Applicant duty to identify differences from the SRP under 50.34(h) and Part 52 analogues, evaluated by staff rather than judged here |
+| nrc-srp-intro-review-process | ch04-organization-of-the-srp-section-template-i-vi.md | Six-part SRP section template I to VI at role depth with review responsibilities and assembly of evaluation findings into the safety evaluation report |
+| nrc-srp-intro-review-process | ch05-maintenance-revision-model-and-2007-changes.md | Section-wise maintenance and citation rule with the March 2007 Specific Changes record, Part 2 named only, and an honest fallback |
+| nrc-srp-intro-review-process | glossary.md (support file) | Synthesized definitions keyed to chapters |
+| nrc-srp-intro-review-process | cheatsheet.md (support file) | Chapter ownership, pin rule, section map, section-wise citation rule, thin classes, and honest fallback wording |
 
 ## 4. Quality Assurance Criteria
 

@@ -123,6 +123,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-15 | `nrc-fire-rg-1-189` | content | RG 1.189 Rev 5 (Oct 2023; ML23214A287); verified via 88 FR 76989 on 2026-11-13; fire protection program orientation, framework depth only | live |
 | live-16 | `nrc-hsi-nureg-0700` | content | NUREG-0700 Revision 4 (Jan 2026; ML26022A094); verified via official NRC publication page on 2026-11-13; HSI design review orientation, no guideline items or numeric values packaged | live |
 | live-17 | `nrc-part21-defect-reporting` | content | 10 CFR Part 21 eCFR pin-check 2026-11-15 with RG 1.234 Rev 1 (Mar 2024, ML24038A311) via FR 2024-06392; defect evaluation and reporting orientation, no reportability verdicts | live |
+| live-18 | `nrc-srp-intro-review-process` | content | NUREG-0800 Introduction Rev 2 (Mar 2007, ML070630046); how-staff-use-the-SRP orientation, no chapter body text, live | live |
 
 ---
 
@@ -179,7 +180,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 | B-01 | `nrc-10cfr-part50-licensing-basis` | 1 | content | 1 | live | **10 CFR Part 50** selected (domestic licensing of production and power reactor facilities). Slice: definitions, 50.34 contents of applications, 50.36 tech specs, 50.54 conditions, 50.59 changes, App A GDC overview, App B pointer only. eCFR pin date: check at build (pin-check 2026-11-08). | - | What is the Part 50 licensing basis shape |
 | B-02 | `nrc-10cfr-part52-col` | 1 | content | 1 | live | **10 CFR Part 52** (ESP, DC, COL, ML). Pair with **RG 1.206 Rev 1** (Oct 2018) Applications for Nuclear Power Plants. eCFR pin date: check at build (pin-check 2026-11-08). | B-01 | COL / design cert application structure |
 | B-03 | `nrc-part21-defect-reporting` | 2 | content | 1 | live | 10 CFR Part 21; eCFR pin-check 2026-11-15 (title 10 current as of 2026-11-12); RG 1.234 Rev 1 (Mar 2024), ML24038A311, verified via FR 2024-06392; evaluation and notification at 21.21, procurement at 21.31 | B-01 | Part 21 evaluation and reporting |
-| B-04 | `nrc-srp-intro-review-process` | 2 | content | 1 | idea | NUREG-0800 **Introduction** and review process material only (not whole SRP). | B-01 | How staff use the SRP |
+| B-04 | `nrc-srp-intro-review-process` | 2 | content | 1 | live | NUREG-0800 **Introduction** and review process material only (not whole SRP). NUREG-0800 Introduction Rev 2, March 2007, ML070630046; live listing plus ADAMS pin 2026-11-15; no Federal Register package notice found. | B-01 | How staff use the SRP |
 | B-05 | `nrc-operator-licensing-part55` | 3 | content | 1 | idea | **10 CFR Part 55** + related operator licensing NUREGs/RGs (**VERIFY** set). | B-01 | Operator licence requirements (civil plant) |
 
 **Anti-scope touch:** B-05 is civil power reactor operators, not DoD.
@@ -448,7 +449,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 17 |
+| Live packs/skills | 18 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

@@ -851,6 +851,48 @@
       "chapter": "cheatsheet.md",
       "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch01-purpose-background-and-objectives-of-the-srp.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch02-scope-of-review-applications-and-amendments.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch03-deviations-from-the-srp.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch04-organization-of-the-srp-section-template-i-vi.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch05-maintenance-revision-model-and-2007-changes.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "cheatsheet.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
     }
   ]
 }

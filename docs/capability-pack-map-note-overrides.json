@@ -687,6 +687,41 @@
       "pack": "nrc-part21-defect-reporting",
       "chapter": "cheatsheet.md",
       "note": "Chapter ownership, pin rules, section map, thin classes, and honest fallback wording"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch01-purpose-background-and-objectives-of-the-srp.md",
+      "note": "SRP purpose, background timeline, and objectives with Part 50 and Part 52 review families named at orientation depth under the single Introduction pin"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch02-scope-of-review-applications-and-amendments.md",
+      "note": "Scope of review as an audit of applicant analysis with depth set up front, covering initial applications and amendments and naming scoping inputs once"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch03-deviations-from-the-srp.md",
+      "note": "Applicant duty to identify differences from the SRP under 50.34(h) and Part 52 analogues, evaluated by staff rather than judged here"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch04-organization-of-the-srp-section-template-i-vi.md",
+      "note": "Six-part SRP section template I to VI at role depth with review responsibilities and assembly of evaluation findings into the safety evaluation report"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "ch05-maintenance-revision-model-and-2007-changes.md",
+      "note": "Section-wise maintenance and citation rule with the March 2007 Specific Changes record, Part 2 named only, and an honest fallback"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters"
+    },
+    {
+      "pack": "nrc-srp-intro-review-process",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter ownership, pin rule, section map, section-wise citation rule, thin classes, and honest fallback wording"
     }
   ]
 }
