@@ -722,6 +722,46 @@
       "pack": "nrc-srp-intro-review-process",
       "chapter": "cheatsheet.md",
       "note": "Chapter ownership, pin rule, section map, section-wise citation rule, thin classes, and honest fallback wording"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch01-nureg-1855-purpose-and-place.md",
+      "note": "NUREG-1855 purpose and place, Rev 1 single pin ML17062A466, NUREG character as staff guidance not regulation"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch02-uncertainty-as-a-decision-consideration.md",
+      "note": "uncertainty as a decision consideration stated once without taxonomy or method, point result read without uncertainty overstates the analysis"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch03-pairing-with-rg-1-174-decisionmaking.md",
+      "note": "pairing with RG 1.174 decision framework at framework depth, FR 2018-01901 cross-cites ML17062A466, no neighbour principle restated"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch04-pairing-with-rg-1-200-technical-adequacy.md",
+      "note": "pairing with RG 1.200 technical adequacy as a distinct question behind the same PRA input, no adequacy criterion restated"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch05-revision-history-and-citation-record.md",
+      "note": "revision history dates and accessions only, Volume 1 historical, Volume 2 never published, cite Rev 1 with ML17062A466 and one-word Decisionmaking"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch06-neighbours-interfaces-and-limits.md",
+      "note": "neighbour ownership in prose, Chapter 19 named only, three-family picture and limits with honest fallback"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "glossary.md",
+      "note": "synthesized definitions keyed to chapters"
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "cheatsheet.md",
+      "note": "chapter-ownership, pin rule, citation record, three-pack pairing map, thin classes, honest fallback wording"
     }
   ]
 }

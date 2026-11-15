@@ -149,9 +149,50 @@
       "chapters": 7,
       "status": "live"
     },
-    {"slug":"nrc-hsi-nureg-0700","title":"NRC NUREG-0700 Revision 4 Human-System Interface Design Review Guidelines (HSI design review orientation)","publisher":"U.S. Nuclear Regulatory Commission (NUREG-0700); reconstructed by JG Systems Consulting Ltd","source_version":"NUREG-0700 Revision 4, January 2026, ML26022A094","license":"Public Domain (US Government work, 17 U.S.C. 105)","license_tier":1,"commercial_use":true,"chapters":7,"status":"live"},
-    {"slug": "nrc-part21-defect-reporting", "title": "10 CFR Part 21 Reporting of Defects and Noncompliance and RG 1.234 Rev 1 (defect evaluation and reporting orientation)", "publisher": "U.S. Government (eCFR; RG 1.234, U.S. Nuclear Regulatory Commission); reconstructed by JG Systems Consulting Ltd", "source_version": "10 CFR Part 21; RG 1.234 Rev 1 (Mar 2024, ML24038A311); eCFR pin-check 2026-11-15", "license": "Public Domain (US Government work, 17 U.S.C. 105)", "license_tier": 1, "commercial_use": true, "chapters": 7, "status": "live"},
-    {"slug": "nrc-srp-intro-review-process", "title": "NUREG-0800 Introduction, Standard Review Plan Review Process (how staff use the SRP orientation)", "publisher": "U.S. Nuclear Regulatory Commission (NUREG-0800 Introduction); reconstructed by JG Systems Consulting Ltd", "source_version": "NUREG-0800 Introduction, Revision 2, March 2007, ML070630046", "license": "Public Domain (US Government work, 17 U.S.C. 105)", "license_tier": 1, "commercial_use": true, "chapters": 5, "status": "live"}
+    {
+      "slug": "nrc-hsi-nureg-0700",
+      "title": "NRC NUREG-0700 Revision 4 Human-System Interface Design Review Guidelines (HSI design review orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (NUREG-0700); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "NUREG-0700 Revision 4, January 2026, ML26022A094",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 7,
+      "status": "live"
+    },
+    {
+      "slug": "nrc-part21-defect-reporting",
+      "title": "10 CFR Part 21 Reporting of Defects and Noncompliance and RG 1.234 Rev 1 (defect evaluation and reporting orientation)",
+      "publisher": "U.S. Government (eCFR; RG 1.234, U.S. Nuclear Regulatory Commission); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "10 CFR Part 21; RG 1.234 Rev 1 (Mar 2024, ML24038A311); eCFR pin-check 2026-11-15",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 7,
+      "status": "live"
+    },
+    {
+      "slug": "nrc-srp-intro-review-process",
+      "title": "NUREG-0800 Introduction, Standard Review Plan Review Process (how staff use the SRP orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (NUREG-0800 Introduction); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "NUREG-0800 Introduction, Revision 2, March 2007, ML070630046",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 5,
+      "status": "live"
+    },
+    {
+      "slug": "nrc-pra-nureg-1855",
+      "title": "NUREG-1855, Guidance on the Treatment of Uncertainties Associated with PRAs in Risk-Informed Decisionmaking (Final Report), Revision 1 (uncertainty treatment orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (NUREG-1855); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "NUREG-1855, Revision 1, March 2017, ML17062A466",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 6,
+      "status": "live"
+    }
   ],
   "planned": []
 }

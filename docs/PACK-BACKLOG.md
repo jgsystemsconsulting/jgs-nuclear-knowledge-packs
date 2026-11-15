@@ -124,6 +124,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-16 | `nrc-hsi-nureg-0700` | content | NUREG-0700 Revision 4 (Jan 2026; ML26022A094); verified via official NRC publication page on 2026-11-13; HSI design review orientation, no guideline items or numeric values packaged | live |
 | live-17 | `nrc-part21-defect-reporting` | content | 10 CFR Part 21 eCFR pin-check 2026-11-15 with RG 1.234 Rev 1 (Mar 2024, ML24038A311) via FR 2024-06392; defect evaluation and reporting orientation, no reportability verdicts | live |
 | live-18 | `nrc-srp-intro-review-process` | content | NUREG-0800 Introduction Rev 2 (Mar 2007, ML070630046); how-staff-use-the-SRP orientation, no chapter body text, live | live |
+| live-19 | `nrc-pra-nureg-1855` | content | NUREG-1855 Rev 1 (Mar 2017, ML17062A466); PRA uncertainty treatment orientation, body not captured, live | live |
 
 ---
 
@@ -205,7 +206,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 |----|------|------|------|------|--------|-----------------|---------|----------|
 | D-01 | `nrc-risk-informed-rg-1-174` | 1 | content | 1 | live | **RG 1.174 Rev. 3**, 2018, ML17317A256. Listing-page pin 2026-11-08. Approach for using PRA in risk-informed decisions on plant-specific licensing-basis changes. | B-01 | ΔCDF / ΔLERF style risk-informed change |
 | D-02 | `nrc-pra-adequacy-rg-1-200` | 1 | content | 1 | live | **RG 1.200 Rev. 3**, Dec 2020, ML20238B871. Listing-page pin 2026-11-08. PRA technical adequacy. | D-01 | Is the PRA good enough for this application |
-| D-03 | `nrc-pra-nureg-1855` | 2 | content | 1 | idea | **NUREG-1855** (guidance on treatment of uncertainty in risk-informed decisionmaking) - **VERIFY** current Rev/ML. | D-01 | Uncertainty treatment |
+| D-03 | `nrc-pra-nureg-1855` | 2 | content | 1 | live | NUREG-1855 Guidance on the Treatment of Uncertainties Associated with PRAs in Risk-Informed Decisionmaking (Final Report), Revision 1, March 2017, ML17062A466; FR-first pin 2026-11-15 (no final FR notice; drafts E8-2082 73 FR 6746 and 2013-08693 78 FR 22349; FR 2018-01901 83 FR 4520 cross-cites ML17062A466) plus live listing and ADAMS; Rev 1 single PDF, Vol 1 Mar 2009 ML090970525 historical, Vol 2 never published; VERIFY cleared | D-01 | Uncertainty treatment |
 | D-04 | `nrc-srp-ch19-pra` | 2 | content | 1 | idea | NUREG-0800 **Chapter 19** PRA and severe accident slices only. | D-01 | Staff review of PRA in applications |
 
 **Risk D:** RG 1.174/1.200 revision pins drift. Always record ML + date.
@@ -449,7 +450,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 18 |
+| Live packs/skills | 19 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

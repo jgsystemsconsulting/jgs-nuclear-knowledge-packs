@@ -893,6 +893,54 @@
       "chapter": "cheatsheet.md",
       "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch01-nureg-1855-purpose-and-place.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch02-uncertainty-as-a-decision-consideration.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch03-pairing-with-rg-1-174-decisionmaking.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch04-pairing-with-rg-1-200-technical-adequacy.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch05-revision-history-and-citation-record.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "ch06-neighbours-interfaces-and-limits.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "glossary.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-pra-nureg-1855",
+      "chapter": "cheatsheet.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": true
     }
   ]
 }

@@ -17,12 +17,12 @@ Rules of construction:
 | 2. Verification & Testing | 2 |
 | 3. Regulatory Framework & Staff Review | 68 |
 | 4. Quality Assurance Criteria | 16 |
-| 5. Risk-Informed Decisionmaking | 16 |
+| 5. Risk-Informed Decisionmaking | 24 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **144** |
+| **Total** | **152** |
 
 ## 1. Life Cycle & Requirements
 
@@ -158,6 +158,14 @@ Rules of construction:
 | nrc-pra-adequacy-rg-1-200 | ch06-rg-1-200-neighbours-and-limits.md | Neighbours and limits: RG 1.174 named in prose, NUREG-1855 and SRP Chapter 19 named only, anti-scope closer |
 | nrc-pra-adequacy-rg-1-200 | glossary.md (support file) | Terms the RG 1.200 pack uses, synthesized from the covered adequacy statements |
 | nrc-pra-adequacy-rg-1-200 | cheatsheet.md (support file) | Which chapter owns an adequacy question, the pin rule, thin classes, and not-advice limits |
+| nrc-pra-nureg-1855 | ch01-nureg-1855-purpose-and-place.md | NUREG-1855 purpose and place, Rev 1 single pin ML17062A466, NUREG character as staff guidance not regulation |
+| nrc-pra-nureg-1855 | ch02-uncertainty-as-a-decision-consideration.md | uncertainty as a decision consideration stated once without taxonomy or method, point result read without uncertainty overstates the analysis |
+| nrc-pra-nureg-1855 | ch03-pairing-with-rg-1-174-decisionmaking.md | pairing with RG 1.174 decision framework at framework depth, FR 2018-01901 cross-cites ML17062A466, no neighbour principle restated |
+| nrc-pra-nureg-1855 | ch04-pairing-with-rg-1-200-technical-adequacy.md | pairing with RG 1.200 technical adequacy as a distinct question behind the same PRA input, no adequacy criterion restated |
+| nrc-pra-nureg-1855 | ch05-revision-history-and-citation-record.md | revision history dates and accessions only, Volume 1 historical, Volume 2 never published, cite Rev 1 with ML17062A466 and one-word Decisionmaking |
+| nrc-pra-nureg-1855 | ch06-neighbours-interfaces-and-limits.md | neighbour ownership in prose, Chapter 19 named only, three-family picture and limits with honest fallback |
+| nrc-pra-nureg-1855 | glossary.md (support file) | synthesized definitions keyed to chapters |
+| nrc-pra-nureg-1855 | cheatsheet.md (support file) | chapter-ownership, pin rule, citation record, three-pack pairing map, thin classes, honest fallback wording |
 
 ## 6. Cyber Security Programs
 

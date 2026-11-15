@@ -1,0 +1,28 @@
+slug: nrc-pra-nureg-1855
+title: "NUREG-1855, Guidance on the Treatment of Uncertainties Associated with PRAs in Risk-Informed Decisionmaking (Final Report), Revision 1 (uncertainty treatment orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (NUREG-1855); reconstructed by JG Systems Consulting Ltd"
+source_version: "NUREG-1855, Revision 1, March 2017, ML17062A466"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the NUREG-1855 (Revision 1, March 2017, ML17062A466) pin facts confirmed FR-first with no final issuance Federal Register notice found (draft notices E8-2082 and 2013-08693; Federal Register notice 2018-01901 cross-cites ML17062A466) plus the live NRC listing and ADAMS PDF metadata; Revision 1 PDF body not captured for pack shipping; synthesized orientation, zero quotations"
+  chapters: 6
+  built_on: "2026-11-15"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105. Commercial use is
+  allowed. No attribution obligation and no share-alike obligation. NRC does
+  not endorse this pack. Notes are synthesized orientation from the pinned
+  NUREG-1855 Revision 1 (March 2017, ML17062A466, confirmed FR-first with no
+  final Federal Register notice found, Federal Register notice 2018-01901
+  cross-citing ML17062A466, plus the live listing and ADAMS metadata on
+  2026-11-15), not copied wholesale. The Revision 1 PDF body was not captured
+  for pack shipping. The pack carries uncertainty-treatment orientation only
+  and ships no NUREG-1855 body text, method, or numeric value. Volume 1
+  (March 2009, ML090970525) is historical and Volume 2 was never published.
+  Verbatim excerpts are capped at two sentences by licence policy and none
+  are used. These notes are not legal or licensing advice, are not a PRA
+  uncertainty analysis, and give no verdict that any plant-specific
+  uncertainty treatment is adequate.
