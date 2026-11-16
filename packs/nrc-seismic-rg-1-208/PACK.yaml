@@ -1,0 +1,25 @@
+slug: nrc-seismic-rg-1-208
+title: "RG 1.208 Site-Specific Earthquake Ground Motion (performance-based seismic orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (RG 1.208); reconstructed by JG Systems Consulting Ltd"
+source_version: "Regulatory Guide 1.208, Rev. 0, March 2007, ML070310619"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the RG 1.208 (Rev. 0, March 2007, ML070310619) pin facts confirmed via the live Division 1 listing on 2026-11-16; the guide body is not captured for pack shipping; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use is allowed;
+  no attribution obligation and no share-alike obligation apply; NRC does not endorse
+  the pack; the notes are synthesized orientation keyed to the recorded RG 1.208
+  pin record (Rev. 0, March 2007, ML070310619, confirmed via the live listing
+  on 2026-11-16), not copied wholesale; no guide PDF body
+  is captured for pack shipping; the pack covers guide role orientation only and
+  carries no seismic hazard values, ground motion equations, spectra,
+  frequencies, performance criteria, or design parameters; the periodic review
+  memos and the predecessor-guide replacement are recorded at history depth only;
+  zero quotations; no source-material URLs appear in pack files; verdict and
+  advice requests are refused.

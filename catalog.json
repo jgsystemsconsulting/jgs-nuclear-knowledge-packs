@@ -247,6 +247,17 @@
       "commercial_use": true,
       "chapters": 5,
       "status": "live"
+    },
+    {
+      "slug": "nrc-seismic-rg-1-208",
+      "title": "RG 1.208 Site-Specific Earthquake Ground Motion (performance-based seismic orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (RG 1.208); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "Regulatory Guide 1.208, Rev. 0, March 2007, ML070310619",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 5,
+      "status": "live"
     }
   ],
   "planned": []

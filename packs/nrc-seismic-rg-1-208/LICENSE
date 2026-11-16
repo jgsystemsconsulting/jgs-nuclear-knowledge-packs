@@ -1,0 +1,27 @@
+nrc-seismic-rg-1-208 pack content licence
+========================================
+
+pack derived from:
+Regulatory Guide 1.208, Performance-Based Approach Define Site-Specific
+Earthquake Ground Motion, Rev. 0, March 2007, accession ML070310619,
+publisher U.S. Nuclear Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link is published
+(see ../../docs/LICENSING.md).
+
+source work is a United States Government work and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute the pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+NRC is a courtesy (see repository NOTICE), not a legal obligation. NRC does
+not endorse the pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded pin;
+no guide PDF body is captured for pack shipping. The pack covers guide role
+orientation only and carries no seismic hazard values, ground motion
+equations, spectra, frequencies, performance criteria, or design parameters.
+Verbatim excerpts are capped at two sentences by licence policy and none are used.
+
+Repository tooling stays under the MIT licence and does not govern pack content (see
+../../LICENSE).

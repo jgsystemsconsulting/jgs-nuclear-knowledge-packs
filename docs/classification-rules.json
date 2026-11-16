@@ -1152,5 +1152,43 @@
       "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
     }
+    ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch01-rg-1-208-identity-and-scope.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch02-performance-based-approach-role.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch03-earthquake-ground-motion-role.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch04-periodic-review-and-replacement.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch05-citation-record-and-neighbours.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    } ,
+    {"pack":"nrc-seismic-rg-1-208","chapter":"cheatsheet.md","cluster":"Regulatory Framework & Staff Review","is_support":true}
   ]
 }

@@ -175,11 +175,15 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | SRP section 15.0 introduction | SRP 15.0, SRP 15.0 introduction, NUREG-0800 15.0 Rev 3 | `nrc-srp-ch15-accident-analysis` |
 | SRP section 15.0.1 and 15.0.2 roles | SRP 15.0.1, SRP 15.0.2, alternative source terms SRP role, transient and accident analysis methods review SRP | `nrc-srp-ch15-accident-analysis` |
 | SRP section 15.0.3 and Draft Rev. 4 status | SRP 15.0.3, SRP 15.0 Draft Rev. 4, NUREG-0800 15.0 ML070710376 | `nrc-srp-ch15-accident-analysis` |
+| RG 1.208 seismic hazard | RG 1.208, RG 1.208 seismic hazard, site-specific earthquake ground motion guide | `nrc-seismic-rg-1-208` |
+| RG 1.208 performance-based | RG 1.208 performance-based, performance-based seismic approach, RG 1.208 approach role | `nrc-seismic-rg-1-208` |
+| RG 1.208 ground motion role | RG 1.208 ground motion role, ground motion characterisation role, site-specific motion role | `nrc-seismic-rg-1-208` |
+| RG 1.208 citation record | RG 1.208 citation, ML070310619, RG 1.208 Rev 0 | `nrc-seismic-rg-1-208` |
 
 ### Agency contexts
 | Agency | Keywords | Packs |
 |---|---|---|
-| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203`, `nrc-srp-ch15-accident-analysis` |
+| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203`, `nrc-srp-ch15-accident-analysis`, `nrc-seismic-rg-1-208` |
 
 ### Deliverables
 | Deliverable | Keywords | Draft | Review | Verify |
@@ -209,6 +213,7 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | Part 73 shape question list | Part 73 questions, physical security shape questions, Part 73 orientation question list | `nrc-part73-physical-security-overview` | `nrc-part73-physical-security-overview` | `nrc-part73-physical-security-overview` |
 | RG 1.203 question list | RG 1.203 questions, evaluation model orientation questions, RG 1.203 question list | `nrc-transient-analysis-rg-1-203` | `nrc-transient-analysis-rg-1-203` | `nrc-transient-analysis-rg-1-203` |
 | SRP Chapter 15 accident analysis question list | SRP Chapter 15 overview questions, SRP 15.0 orientation questions, Chapter 15 accident analysis orientation question list | `nrc-srp-ch15-accident-analysis` | `nrc-srp-ch15-accident-analysis` | `nrc-srp-ch15-accident-analysis` |
+| RG 1.208 question list | RG 1.208 questions, site-specific ground motion orientation questions, RG 1.208 question list | `nrc-seismic-rg-1-208` | `nrc-seismic-rg-1-208` | `nrc-seismic-rg-1-208` |
 
 ### Licences
 | Pack | Licence |
@@ -243,8 +248,8 @@ noted and skipped; if none remain, fall back to route-only.
 - Deliverable stage chains come only from Deliverables rows; empty cells skip that stage.
 - `/nuclear` never overwrites an existing file without a yes at a gate.
 - **Sector charter.** Catalogue covers civilian nuclear power plant digital I&C
-software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, SRP Chapter 19 PRA and severe-accident orientation, SRP Chapter 7 I&C overview orientation, Part 73 physical security shape orientation, RG 1.203 evaluation-model orientation, and SRP Chapter 15 accident analysis orientation under live packs
-(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203`, `nrc-srp-ch15-accident-analysis`) plus name-only
+software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, SRP Chapter 19 PRA and severe-accident orientation, SRP Chapter 7 I&C overview orientation, Part 73 physical security shape orientation, RG 1.203 evaluation-model orientation, SRP Chapter 15 accident analysis orientation, and RG 1.208 seismic hazard orientation under live packs
+(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203`, `nrc-srp-ch15-accident-analysis`, `nrc-seismic-rg-1-208`) plus name-only
   standards signposts. It is not a general nuclear engineering library.
 - **Never route or invent content for:** nuclear weapons or weapons-design
   physics; classified, export-controlled, or safeguards-sensitive material

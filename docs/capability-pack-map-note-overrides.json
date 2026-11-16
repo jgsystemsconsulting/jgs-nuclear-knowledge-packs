@@ -938,5 +938,37 @@
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, pin rule, slice map, citation rule, thin classes, honest fallback wording"
     }
+    ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch01-rg-1-208-identity-and-scope.md",
+      "note": "RG 1.208 identity and scope, Rev. 0 March 2007 ML070310619 via live Division 1 listing, regulatory basis named only"
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch02-performance-based-approach-role.md",
+      "note": "Performance-based approach role defining ground motion toward target performance goal, no criteria or targets"
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch03-earthquake-ground-motion-role.md",
+      "note": "Earthquake ground motion role as design input definition, no spectra frequencies or parameters"
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch04-periodic-review-and-replacement.md",
+      "note": "Periodic review record and RG 1.165 replacement lineage at history depth only"
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "ch05-citation-record-and-neighbours.md",
+      "note": "Citation rule and neighbour ownership at naming depth, honest fallback wording"
+    } ,
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters"
+    } ,
+    {"pack":"nrc-seismic-rg-1-208","chapter":"cheatsheet.md","note":"Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"}
   ]
 }

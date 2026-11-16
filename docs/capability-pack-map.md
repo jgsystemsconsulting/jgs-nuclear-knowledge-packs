@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 96 |
+| 3. Regulatory Framework & Staff Review | 103 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **187** |
+| **Total** | **194** |
 
 ## 1. Life Cycle & Requirements
 
@@ -144,6 +144,13 @@ Rules of construction:
 | nrc-srp-ch15-accident-analysis | ch05-maintenance-model-and-fence-out.md | Maintenance model and event-class fence-out, sections 15.1 through 15.10 fence records only |
 | nrc-srp-ch15-accident-analysis | glossary.md (support file) | Synthesized definitions keyed to chapters |
 | nrc-srp-ch15-accident-analysis | cheatsheet.md (support file) | Chapter-ownership, pin rule, slice map, citation rule, thin classes, honest fallback wording |
+| nrc-seismic-rg-1-208 | ch01-rg-1-208-identity-and-scope.md | RG 1.208 identity and scope, Rev. 0 March 2007 ML070310619 via live Division 1 listing, regulatory basis named only |
+| nrc-seismic-rg-1-208 | ch02-performance-based-approach-role.md | Performance-based approach role defining ground motion toward target performance goal, no criteria or targets |
+| nrc-seismic-rg-1-208 | ch03-earthquake-ground-motion-role.md | Earthquake ground motion role as design input definition, no spectra frequencies or parameters |
+| nrc-seismic-rg-1-208 | ch04-periodic-review-and-replacement.md | Periodic review record and RG 1.165 replacement lineage at history depth only |
+| nrc-seismic-rg-1-208 | ch05-citation-record-and-neighbours.md | Citation rule and neighbour ownership at naming depth, honest fallback wording |
+| nrc-seismic-rg-1-208 | glossary.md (support file) | Synthesized definitions keyed to chapters |
+| nrc-seismic-rg-1-208 | cheatsheet.md (support file) | Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording |
 
 ## 4. Quality Assurance Criteria
 
