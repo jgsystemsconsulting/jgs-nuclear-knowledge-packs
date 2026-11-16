@@ -260,13 +260,13 @@ source: 2026-11-16-nrc-srp-ch15-accident-analysis
 All seven new notes (five chapters, glossary.md, cheatsheet.md) sit in the existing cluster "Regulatory Framework & Staff Review"; no new cluster is created and no existing note moves cluster in this run. EXPECTED_NOTES_COUNT moves 180 to 187 and that cluster THRESHOLDS value moves 89 to 96, refreshed from regen output. The pack subject is SRP Chapter 15 staff review of transient and accident analysis, the same staff-review frame as the live Part 50, SRP Introduction, RG 1.203, and SRP Chapter 7 overview packs, so retrieval belongs with the staff-review cluster. Rejected: a new accident-analysis cluster (one seven-note pack with no retrieval evidence, under a name that could promise event-class coverage the slice fence forbids) and splitting notes across clusters (the 15.0 overview family is one slice; fragmenting it would blur the slice boundary).
 
 ## AD-44
-status: proposed
+status: verified
 source: 2026-11-16-nrc-seismic-rg-1-208
 
 Contents provenance is fixed as a single pin: Regulatory Guide 1.208, Performance-Based Approach to Define Site-Specific Earthquake Ground Motion, Rev. 0, March 2007, ML070310619, confirmed via the live listing page (prior P5 safety-pin-sweep PDF cover check), recorded in docs/superpowers/research/2026-11-16-nrc-seismic-rg-1-208-research.md, with the guide body not captured for pack shipping. No dedicated FR issuance notice exists; E7-2372 (72 FR 6620) lists RG 1.208 / DG-1146 in an impending table. PACK.yaml follows the live tier-1 pattern: license "Public Domain (US Government work, 17 U.S.C. 105)", license_tier 1, commercial_use true, share_alike false, attribution_required false. The pack LICENSE carries the standard public domain notice for US Government work, naming one source. Repository tooling stays under the repository MIT licence and MIT never governs pack content. At build the executor re-checks the pin (listing page re-fetch confirming ML070310619 still carries the guide); a resolving listing conflict stops the build per req-31; a dead, absent, or bot-walled listing never blocks on the recorded pin alone. The guide remains Rev. 0; no later revision exists.
 
 ## AD-45
-status: proposed
+status: verified
 source: 2026-11-16-nrc-seismic-rg-1-208
 
 All seven new notes (five chapters, glossary.md, cheatsheet.md) sit in the existing cluster "Regulatory Framework & Staff Review"; no new cluster is created and no existing note moves cluster in this run. EXPECTED_NOTES_COUNT moves 187 to 194 and that cluster THRESHOLDS value moves 96 to 103, refreshed from regen output. The pack subject is site-specific seismic hazard methodology, the same staff-review frame as the live Part 50, SRP, and RG family packs, so retrieval belongs with the staff-review cluster. Rejected: a new seismic cluster (one seven-note pack with no retrieval evidence) and any engineering-design cluster (the guide is staff method guidance, not design specification).
