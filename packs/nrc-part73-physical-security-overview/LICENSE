@@ -1,0 +1,27 @@
+nrc-part73-physical-security-overview pack content licence
+=============================================================
+
+This pack is derived from:
+10 CFR Part 73, Physical Protection of Plants and Materials,
+Code of Federal Regulations, live eCFR text at the recorded issue date,
+publisher U.S. Nuclear Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link is published
+(see ../../docs/LICENSING.md).
+
+The source is a work of the United States Government and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute this pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+the NRC is a courtesy (see the repository NOTICE), not a legal obligation.
+The NRC does not endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded eCFR structure pin;
+no section body text was captured for pack shipping. The pack is a high-level
+public shape map and no protection tactic, measure, or threat-scenario content ships.
+Subpart D safeguards-handling requirements are not packaged.
+Verbatim excerpts are capped at two sentences by licence policy and none are used.
+
+Repository tooling stays under the repository MIT licence and does not govern
+pack content (see ../../LICENSE).

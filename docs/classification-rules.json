@@ -1025,6 +1025,48 @@
       "chapter": "cheatsheet.md",
       "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "ch01-part-73-identity-and-subpart-map.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "ch02-protection-objectives-roles.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "ch03-access-authorization-family.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "ch04-cyber-and-notifications.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "ch05-maintenance-model-and-boundaries.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    } ,
+    {
+      "pack": "nrc-part73-physical-security-overview",
+      "chapter": "cheatsheet.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
     }
   ]
 }

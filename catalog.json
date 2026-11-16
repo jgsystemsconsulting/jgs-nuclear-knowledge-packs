@@ -214,6 +214,17 @@
       "commercial_use": true,
       "chapters": 5,
       "status": "live"
+    },
+  {
+      "slug": "nrc-part73-physical-security-overview",
+      "title": "10 CFR Part 73 Physical Protection (civil power-reactor shape map)",
+      "publisher": "U.S. Nuclear Regulatory Commission (10 CFR Part 73); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "10 CFR Part 73, eCFR title 10 issue date 2026-11-12, civil slice sections 73.1, 73.20, 73.50, 73.55, 73.56, 73.58, 73.100, 73.110, 73.120, 73.1200-73.1215",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 5,
+      "status": "live"
     }
   ],
   "planned": []

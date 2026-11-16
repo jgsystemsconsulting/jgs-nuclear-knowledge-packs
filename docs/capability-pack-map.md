@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 75 |
+| 3. Regulatory Framework & Staff Review | 82 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **166** |
+| **Total** | **173** |
 
 ## 1. Life Cycle & Requirements
 
@@ -123,6 +123,13 @@ Rules of construction:
 | nrc-srp-ch7-ic-overview | ch05-chapter-7-maintenance-model-and-boundaries.md | Section-wise citation rule, fence-out records named only, no whole-book or whole-chapter revision. |
 | nrc-srp-ch7-ic-overview | glossary.md (support file) | Synthesized definitions keyed to chapters. |
 | nrc-srp-ch7-ic-overview | cheatsheet.md (support file) | Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording. |
+| nrc-part73-physical-security-overview | ch01-part-73-identity-and-subpart-map.md | Part 73 identity and subpart map A through J plus T, civil slice inventory, 73.1 purpose and scope role, eCFR issue date pin. |
+| nrc-part73-physical-security-overview | ch02-protection-objectives-roles.md | 73.20 general performance objective, 73.50 licensed activities, 73.55 power-reactor radiological sabotage, 73.100 technology-inclusive, roles only. |
+| nrc-part73-physical-security-overview | ch03-access-authorization-family.md | 73.56 personnel access authorization, 73.120 commercial program, 73.58 safety/security interface, roles only. |
+| nrc-part73-physical-security-overview | ch04-cyber-and-notifications.md | 73.110 technology-inclusive digital-systems role with RG 5.71 neighbour named only, 73.54 named only, Subpart T notifications family roles. |
+| nrc-part73-physical-security-overview | ch05-maintenance-model-and-boundaries.md | Current-eCFR citation rule, safeguards boundary named once, fence-out records named once, no invented revision number. |
+| nrc-part73-physical-security-overview | glossary.md (support file) | Synthesized definitions keyed to chapters. |
+| nrc-part73-physical-security-overview | cheatsheet.md (support file) | Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording. |
 
 ## 4. Quality Assurance Criteria
 

@@ -440,6 +440,41 @@
           "pack": "nrc-srp-ch7-ic-overview",
           "chapter": "cheatsheet.md (support file)",
           "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "ch01-part-73-identity-and-subpart-map.md",
+          "note": "Part 73 identity and subpart map A through J plus T, civil slice inventory, 73.1 purpose and scope role, eCFR issue date pin."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "ch02-protection-objectives-roles.md",
+          "note": "73.20 general performance objective, 73.50 licensed activities, 73.55 power-reactor radiological sabotage, 73.100 technology-inclusive, roles only."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "ch03-access-authorization-family.md",
+          "note": "73.56 personnel access authorization, 73.120 commercial program, 73.58 safety/security interface, roles only."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "ch04-cyber-and-notifications.md",
+          "note": "73.110 technology-inclusive digital-systems role with RG 5.71 neighbour named only, 73.54 named only, Subpart T notifications family roles."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "ch05-maintenance-model-and-boundaries.md",
+          "note": "Current-eCFR citation rule, safeguards boundary named once, fence-out records named once, no invented revision number."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "glossary.md (support file)",
+          "note": "Synthesized definitions keyed to chapters."
+        },
+        {
+          "pack": "nrc-part73-physical-security-overview",
+          "chapter": "cheatsheet.md (support file)",
+          "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
         }
       ]
     },

@@ -127,6 +127,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-19 | `nrc-pra-nureg-1855` | content | NUREG-1855 Rev 1 (Mar 2017, ML17062A466); PRA uncertainty treatment orientation, body not captured, live | live |
 | live-20 | `nrc-srp-ch19-pra` | content | NUREG-0800 Chapter 19 PRA and severe-accident orientation (six section pins; 19.0 Final Rev. 3 ML15089A068, 19.1 Rev. 3 ML12193A107); slices only, no section content, live | live |
 | live-21 | `nrc-srp-ch7-ic-overview` | content | NUREG-0800 Chapter 7 I&C orientation (four section pins; 7.0 Rev. 7 ML16020A049, 7.1 Rev. 6 ML16020A050); slices only, no section content, live | live |
+| live-22 | `nrc-part73-physical-security-overview` | content | 10 CFR Part 73 physical protection shape map (civil power-reactor slice, eCFR pin 2026-11-12); shape map only, no requirement text, live | live |
 
 ---
 
@@ -240,7 +241,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 | id | slug | wave | kind | tier | status | primary sources | depends | user job |
 |----|------|------|------|------|--------|-----------------|---------|----------|
 | G-01 | `nrc-cyber-rg-5-71` | 1 | content | 1 | live | **RG 5.71 Rev. 1**, Feb 2023, ML22258A204. Listing-page pin 2026-11-08. Pair **10 CFR 73.54**. | live-01 (SDOE contrast) | Cyber program vs RG 1.152 SDOE |
-| G-02 | `nrc-part73-physical-security-overview` | 2 | content | 1 | idea | **10 CFR Part 73** selected civil power-reactor requirements (high-level map, not safeguards details that are sensitive). Stay on public eCFR text only. | G-01 | Physical security regulatory shape |
+| G-02 | `nrc-part73-physical-security-overview` | 2 | content | 1 | live | 10 CFR Part 73, live eCFR structure at issue date 2026-11-12; FR 2023-03944 (88 FR 15864) and 2015-27855 (80 FR 67264) amendment history; high-level public shape map, civil power-reactor slice; Subpart D safeguards boundary named only, never-02 respected; Stay on public eCFR text only; eCFR pin confirmed 2026-11-16 | G-01 | Physical security regulatory shape |
 | G-03 | `nrc-security-rg-family` | 3 | content | 1 | idea | Additional Div 5 RGs as needed (**VERIFY** set; exclude anything non-public). | G-02 | Specialist security RG lookup |
 
 **Anti-scope:** No classified DBT details, no weapons, no force-on-force tactics beyond public RG/regulation text.
@@ -452,7 +453,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 21 |
+| Live packs/skills | 22 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |
