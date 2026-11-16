@@ -201,6 +201,17 @@
       "license": "Public Domain (US Government work, 17 U.S.C. 105)",
       "license_tier": 1,
       "commercial_use": true,
+ "chapters": 5,
+ "status": "live"
+},
+    {
+      "slug": "nrc-srp-ch7-ic-overview",
+      "title": "NUREG-0800 Chapter 7 Instrumentation and Controls Overview (SRP I&C review orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (NUREG-0800 Chapter 7); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "NUREG-0800 Chapter 7, sections 7.0 Rev. 7 08/2016 ML16020A049, 7.1 Rev. 6 08/2016 ML16020A050, Appendix 7.0-A Rev. 6 08/2016 ML16019A085, Appendix 7.1-A Rev. 6 08/2016 ML16019A088",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
       "chapters": 5,
       "status": "live"
     }

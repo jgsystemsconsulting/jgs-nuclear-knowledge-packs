@@ -983,6 +983,48 @@
       "chapter": "cheatsheet.md",
       "cluster": "Risk-Informed Decisionmaking",
       "is_support": true
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch01-srp-chapter-7-identity-and-7-0-overview.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch02-srp-7-1-introduction-role.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch03-srp-7-0-a-digital-ic-review-process.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch04-srp-7-1-a-criteria-appendix-role.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch05-chapter-7-maintenance-model-and-boundaries.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "cheatsheet.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
     }
   ]
 }

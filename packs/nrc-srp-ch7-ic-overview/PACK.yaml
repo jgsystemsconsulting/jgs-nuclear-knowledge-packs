@@ -1,0 +1,26 @@
+slug: nrc-srp-ch7-ic-overview
+title: "NUREG-0800 Chapter 7 Instrumentation and Controls Overview (SRP I&C review orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (NUREG-0800 Chapter 7); reconstructed by JG Systems Consulting Ltd"
+source_version: "NUREG-0800 Chapter 7, sections 7.0 Rev. 7 08/2016 ML16020A049, 7.1 Rev. 6 08/2016 ML16020A050, Appendix 7.0-A Rev. 6 08/2016 ML16019A085, Appendix 7.1-A Rev. 6 08/2016 ML16019A088"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the NUREG-0800 Chapter 7 slice pins (7.0 Rev. 7 08/2016 ML16020A049, 7.1 Rev. 6 08/2016 ML16020A050, Appendix 7.0-A Rev. 6 08/2016 ML16019A085, Appendix 7.1-A Rev. 6 08/2016 ML16019A088, all issued through Federal Register notice 2016-20873) confirmed on the pin-check date via the live chapter listing and ADAMS PDF metadata; no section PDF body captured for pack shipping; BTP-covered material and sections outside the slice named as fence-out records and not packaged; Appendix 7.1-A stated at naming depth only; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use allowed;
+  no attribution obligation and no share-alike obligation; NRC does not endorse
+  this pack; notes are synthesized orientation from the pinned Chapter 7 slice
+  record (four pieces, FR-noticed through 2016-20873, confirmed via the live
+  chapter listing and ADAMS metadata on 2026-11-16), not copied wholesale; no
+  section PDF body was captured for pack shipping; the pack covers the intro and
+  selected sections only and names BTP-covered and outside-slice material as
+  fence-out records; Appendix 7.1-A is stated at naming depth only; verbatim
+  excerpts capped at two sentences by licence policy and none used; these notes
+  are not legal or licensing advice, are not a safety review or acceptance
+  determination for any real system or application, and carry no plant-specific
+  licensing basis.

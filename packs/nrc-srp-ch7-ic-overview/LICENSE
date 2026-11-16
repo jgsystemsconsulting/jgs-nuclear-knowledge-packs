@@ -1,0 +1,25 @@
+nrc-srp-ch7-ic-overview pack content licence
+===============================================
+This pack is derived from:
+NUREG-0800, Standard Review Plan for the Review of Safety Analysis Reports
+for Nuclear Power Plants (LWR Edition), Chapter 7 sections pinned in the
+source_version record of PACK.yaml (7.0 Rev. 7 08/2016 ML16020A049,
+7.1 Rev. 6 08/2016 ML16020A050, Appendix 7.0-A Rev. 6 08/2016 ML16019A085,
+Appendix 7.1-A Rev. 6 08/2016 ML16019A088), publisher U.S. Nuclear Regulatory Commission.
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link is published
+(see ../../docs/LICENSING.md).
+The source work is a work of the United States Government and is not subject
+to copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute the pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+the NRC is a courtesy (see the repository NOTICE), not a legal obligation.
+The NRC does not endorse this pack or its authors.
+Pack content is synthesized orientation keyed to the recorded section pins;
+no section PDF body was captured for pack shipping. The pack covers the intro
+and selected sections only, and BTP-covered and outside-slice material is
+named, not packaged. Appendix 7.1-A is stated at naming depth only.
+Verbatim excerpts are capped at two sentences by licence policy and none
+are used.
+Repository tooling stays MIT and does not govern pack content (see
+../../LICENSE).

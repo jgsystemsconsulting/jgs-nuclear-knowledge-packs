@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 68 |
+| 3. Regulatory Framework & Staff Review | 75 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **159** |
+| **Total** | **166** |
 
 ## 1. Life Cycle & Requirements
 
@@ -116,6 +116,13 @@ Rules of construction:
 | nrc-srp-intro-review-process | ch05-maintenance-revision-model-and-2007-changes.md | Section-wise maintenance and citation rule with the March 2007 Specific Changes record, Part 2 named only, and an honest fallback |
 | nrc-srp-intro-review-process | glossary.md (support file) | Synthesized definitions keyed to chapters |
 | nrc-srp-intro-review-process | cheatsheet.md (support file) | Chapter ownership, pin rule, section map, section-wise citation rule, thin classes, and honest fallback wording |
+| nrc-srp-ch7-ic-overview | ch01-srp-chapter-7-identity-and-7-0-overview.md | Chapter 7 identity and section-wise inventory, 7.0 overview review process role, Rev. 7 ML16020A049 via FR 2016-20873. |
+| nrc-srp-ch7-ic-overview | ch02-srp-7-1-introduction-role.md | 7.1 framing introduction role, Rev. 6 ML16020A050, organization detail stays in section. |
+| nrc-srp-ch7-ic-overview | ch03-srp-7-0-a-digital-ic-review-process.md | 7.0-A review-process companion role for digital systems, Rev. 6 ML16019A085, BTP-depth material named only. |
+| nrc-srp-ch7-ic-overview | ch04-srp-7-1-a-criteria-appendix-role.md | 7.1-A subject-and-role only, Rev. 6 ML16019A088, no criterion or guideline value packaged. |
+| nrc-srp-ch7-ic-overview | ch05-chapter-7-maintenance-model-and-boundaries.md | Section-wise citation rule, fence-out records named only, no whole-book or whole-chapter revision. |
+| nrc-srp-ch7-ic-overview | glossary.md (support file) | Synthesized definitions keyed to chapters. |
+| nrc-srp-ch7-ic-overview | cheatsheet.md (support file) | Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording. |
 
 ## 4. Quality Assurance Criteria
 

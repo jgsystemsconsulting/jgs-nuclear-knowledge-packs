@@ -160,10 +160,10 @@ ROUTING_MAP_PAIR = [
 EMPTY_TREE_PAIR = [
     (
         "THRESHOLDS live",
-        'THRESHOLDS: dict[str, int] = {"Life Cycle & Requirements": 8, "Verification & Testing": 2, "Regulatory Framework & Staff Review": 68, "Quality Assurance Criteria": 16, "Risk-Informed Decisionmaking": 31, "Cyber Security Programs": 8, "Accident Monitoring": 8, "Fire Protection Programs": 9, "Human Factors & HSI": 9}',
+        'THRESHOLDS: dict[str, int] = {"Life Cycle & Requirements": 8, "Verification & Testing": 2, "Regulatory Framework & Staff Review": 75, "Quality Assurance Criteria": 16, "Risk-Informed Decisionmaking": 31, "Cyber Security Programs": 8, "Accident Monitoring": 8, "Fire Protection Programs": 9, "Human Factors & HSI": 9}',
         MAP_TWIN,
     ),
-    ("EXPECTED_NOTES_COUNT one-hundred-fifty-nine", "EXPECTED_NOTES_COUNT = 159", GEN_TWIN),
+    ("EXPECTED_NOTES_COUNT one-hundred-sixty-six", "EXPECTED_NOTES_COUNT = 166", GEN_TWIN),
     (
         "expected_signposts nuclear-signpost",
         'expected_signposts: list[str] = ["nuclear-signpost"]',

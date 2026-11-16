@@ -159,11 +159,15 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | SRP section 19.1 PRA adequacy | SRP 19.1, PRA technical adequacy SRP, SRP PRA results adequacy | `nrc-srp-ch19-pra` |
 | SRP section 19.2 licensing basis risk | SRP 19.2, SRP licensing basis change review, risk information licensing basis SRP | `nrc-srp-ch19-pra` |
 | SRP section 19.4 loss of large areas | SRP 19.4, loss of large areas SRP, severe accident strategies SRP | `nrc-srp-ch19-pra` |
+| SRP Chapter 7 I&C overview | SRP chapter 7, NUREG-0800 chapter 7, chapter 7 overview SRP, I&C review process SRP | `nrc-srp-ch7-ic-overview` |
+| SRP section 7.0 review process | SRP 7.0, SRP overview review process, chapter 7 review process SRP | `nrc-srp-ch7-ic-overview` |
+| SRP appendix 7.0-A digital review process | SRP appendix 7.0-A, digital I&C review process SRP, SRP digital review process appendix | `nrc-srp-ch7-ic-overview` |
+| SRP appendix 7.1-A orientation | SRP appendix 7.1-A, SRP 7.1-A, I&C criteria appendix SRP | `nrc-srp-ch7-ic-overview` |
 
 ### Agency contexts
 | Agency | Keywords | Packs |
 |---|---|---|
-| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra` |
+| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview` |
 
 ### Deliverables
 | Deliverable | Keywords | Draft | Review | Verify |
@@ -189,6 +193,7 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | SRP introduction question list | SRP introduction questions, how staff use the SRP questions, SRP orientation question list | `nrc-srp-intro-review-process` | `nrc-srp-intro-review-process` | `nrc-srp-intro-review-process` |
 | PRA uncertainty treatment question list | NUREG-1855 questions, PRA uncertainty question list, uncertainty treatment questions | `nrc-pra-nureg-1855` | `nrc-pra-nureg-1855` | `nrc-pra-nureg-1855` |
 | SRP Chapter 19 PRA question list | SRP Chapter 19 questions, SRP PRA review questions, chapter 19 orientation question list | `nrc-srp-ch19-pra` | `nrc-srp-ch19-pra` | `nrc-srp-ch19-pra` |
+| SRP Chapter 7 question list | SRP Chapter 7 questions, SRP I&C review questions, chapter 7 orientation question list | `nrc-srp-ch7-ic-overview` | `nrc-srp-ch7-ic-overview` | `nrc-srp-ch7-ic-overview` |
 
 ### Licences
 | Pack | Licence |
@@ -223,8 +228,8 @@ noted and skipped; if none remain, fall back to route-only.
 - Deliverable stage chains come only from Deliverables rows; empty cells skip that stage.
 - `/nuclear` never overwrites an existing file without a yes at a gate.
 - **Sector charter.** Catalogue covers civilian nuclear power plant digital I&C
-software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, and SRP Chapter 19 PRA and severe-accident orientation under live packs
-(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`) plus name-only
+software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, SRP Chapter 19 PRA and severe-accident orientation, and SRP Chapter 7 I&C overview orientation under live packs
+(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`) plus name-only
   standards signposts. It is not a general nuclear engineering library.
 - **Never route or invent content for:** nuclear weapons or weapons-design
   physics; classified, export-controlled, or safeguards-sensitive material

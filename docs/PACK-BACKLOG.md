@@ -126,6 +126,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-18 | `nrc-srp-intro-review-process` | content | NUREG-0800 Introduction Rev 2 (Mar 2007, ML070630046); how-staff-use-the-SRP orientation, no chapter body text, live | live |
 | live-19 | `nrc-pra-nureg-1855` | content | NUREG-1855 Rev 1 (Mar 2017, ML17062A466); PRA uncertainty treatment orientation, body not captured, live | live |
 | live-20 | `nrc-srp-ch19-pra` | content | NUREG-0800 Chapter 19 PRA and severe-accident orientation (six section pins; 19.0 Final Rev. 3 ML15089A068, 19.1 Rev. 3 ML12193A107); slices only, no section content, live | live |
+| live-21 | `nrc-srp-ch7-ic-overview` | content | NUREG-0800 Chapter 7 I&C orientation (four section pins; 7.0 Rev. 7 ML16020A049, 7.1 Rev. 6 ML16020A050); slices only, no section content, live | live |
 
 ---
 
@@ -164,7 +165,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 |----|------|------|------|------|--------|--------------------------------|---------|----------|
 | A-01 | `nrc-btp-7-18-plc` | 1 | content | 1 | live | NUREG-0800 **BTP 7-18 Rev. 6**, August 2016, ML16019A327. Listing-page pin 2026-11-07. PDF body not captured. | live-01 | Staff/applicant questions on PLCs in digital safety I&C |
 | A-02 | `nrc-btp-7-19-d3` | 1 | content | 1 | deferred (fork-blocked, X1) | NUREG-0800 **BTP 7-19 Rev. 9**, May 2024, ML24005A077. Listing-page + FR pin 2026-11-08. Defense-in-depth and diversity / digital CCF. X15: out of pack body (P19 pointer) pending human fork. Do **not** start any A-02 pack body until fork X1 resolves: see "Carried fork" in docs/superpowers/packages/2026-11-10-pack-backlog-wave1-rest-packages.md. Guard marks the block only; it does not resolve X1 and does not amend X15. | live-01, A-01 | D3, CCF, coping analysis for digital upgrades |
-| A-03 | `nrc-srp-ch7-ic-overview` | 2 | content | 1 | idea | NUREG-0800 **Chapter 7** intro + selected sections **excluding** 7-14/7-18/7-19/7.1-D already covered. Slice: 7.0, 7.1, App 7.0-A / 7.1-A only unless a later row takes more. | live-01 | What SRP Ch7 expects at system level |
+| A-03 | `nrc-srp-ch7-ic-overview` | 2 | content | 1 | live | NUREG-0800 Chapter 7 sections 7.0 Rev. 7 08/2016 ML16020A049, 7.1 Rev. 6 08/2016 ML16020A050, Appendix 7.0-A Rev. 6 08/2016 ML16019A085, Appendix 7.1-A Rev. 6 08/2016 ML16019A088; FR 2016-20873 (81 FR 60029); live listing plus ADAMS pin 2026-11-16; intro and selected sections only, excluding 7-14/7-18/7-19/7.1-D already covered, fence-out pieces named out | live-01 | What SRP Ch7 expects at system level |
 | A-04 | `nrc-digital-ic-routing` | 1 | orchestrator-extend | n/a | deferred | No new sources. A-01 scope done: `nrc-btp-7-18-plc` is live and its Topics, NRC Agency, and Deliverables rows are in `packs/nuclear/SKILL.md`. Residual only: after the relevant A-02 or A-03 pack exists in `packs/` and is live, check its Topics and Deliverables routing and thin-pack step-down from `nrc-nuclear` (take the next pack on the row when the selected pack flags the question thin; at most six packs per Topics row). Add no row for a missing pack slug. T-01 continuous duty noted: after every live pack, update Topics, Agency, and Deliverables rows, thin-pack step-down, and anti-scope refuse paths; A-04 tracks only this Theme A residual. | A-02, A-03 | `/nuclear` finds digital packs |
 
 **Chapter sketch A-01:** PLC role in safety I&C; software vs firmware boundary; life-cycle expectations vs BTP 7-14; commercial dedication touchpoints; failure modes staff eye; documentation set; anti-patterns; connects to RG 1.152 / 7.1-D.
@@ -451,7 +452,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 20 |
+| Live packs/skills | 21 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

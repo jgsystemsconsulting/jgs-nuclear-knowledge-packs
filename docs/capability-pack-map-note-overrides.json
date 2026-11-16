@@ -797,6 +797,41 @@
       "pack": "nrc-srp-ch19-pra",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch01-srp-chapter-7-identity-and-7-0-overview.md",
+      "note": "Chapter 7 identity and section-wise inventory, 7.0 overview review process role, Rev. 7 ML16020A049 via FR 2016-20873."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch02-srp-7-1-introduction-role.md",
+      "note": "7.1 framing introduction role, Rev. 6 ML16020A050, organization detail stays in section."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch03-srp-7-0-a-digital-ic-review-process.md",
+      "note": "7.0-A review-process companion role for digital systems, Rev. 6 ML16019A085, BTP-depth material named only."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch04-srp-7-1-a-criteria-appendix-role.md",
+      "note": "7.1-A subject-and-role only, Rev. 6 ML16019A088, no criterion or guideline value packaged."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "ch05-chapter-7-maintenance-model-and-boundaries.md",
+      "note": "Section-wise citation rule, fence-out records named only, no whole-book or whole-chapter revision."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters."
+    },
+    {
+      "pack": "nrc-srp-ch7-ic-overview",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
     }
   ]
 }
