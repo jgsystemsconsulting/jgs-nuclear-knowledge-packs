@@ -1,0 +1,25 @@
+slug: nrc-seismic-rg-1-60-family
+title: "RG 1.60 Family Design Response Spectra (seismic design input orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (RG 1.60 family); reconstructed by JG Systems Consulting Ltd"
+source_version: "Regulatory Guide 1.60, Design Response Spectra for Seismic Design of Nuclear Power Plants, Rev. 2, July 2014, ML13210A432; Regulatory Guide 1.61, Damping Values for Seismic Design of Nuclear Power Plants, Rev. 2, December 2023, ML23284A272; Regulatory Guide 1.92, Combining Modal Responses and Spatial Components in Seismic Response Analysis, Rev. 3, October 2012, ML12220A043"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from three recorded RG 1.60 family pins confirmed via Federal Register issuance records on 2026-11-16 (79 FR 40795; 88 FR 85824; 77 FR 69509); guide bodies not captured in pack shipping; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use is allowed;
+  no attribution obligation and no share-alike obligation apply; NRC does not endorse
+  this pack; notes are synthesized orientation keyed to the three recorded RG 1.60
+  family pin records (RG 1.60 Rev. 2, July 2014, ML13210A432; RG 1.61 Rev. 2,
+  December 2023, ML23284A272; RG 1.92 Rev. 3, October 2012, ML12220A043),
+  not copied wholesale; no guide PDF body is captured in pack shipping; this pack covers
+  guide role orientation only and carries no spectra values, damping numbers,
+  combination equations, rule tables, site-specific parameters, or design specification
+  content; the RG 1.92 listing-month note and periodic review memos are recorded at
+  history depth only; zero quotations; no source-material URLs appear in pack files;
+  verdict and advice requests are refused.

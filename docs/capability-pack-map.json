@@ -580,6 +580,41 @@
           "pack": "nrc-seismic-rg-1-208",
           "chapter": "cheatsheet.md (support file)",
           "note": "Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "ch01-family-identity-and-membership.md",
+          "note": "RG 1.60 design response spectra family identity and membership, three recorded pins with Federal Register anchors, role orientation only"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "ch02-rg-1-60-spectra-role.md",
+          "note": "RG 1.60 Rev. 2 July 2014 ML13210A432 design response spectra role, no spectra values or parameters"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "ch03-rg-1-61-damping-role.md",
+          "note": "RG 1.61 Rev. 2 December 2023 ML23284A272 damping values role, no damping numbers or method content"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "ch04-rg-1-92-modal-combination-role.md",
+          "note": "RG 1.92 Rev. 3 October 2012 ML12220A043 modal combination role, no equations rule tables or criteria"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "ch05-family-citation-record-and-neighbours.md",
+          "note": "Family citation record and neighbour ownership at naming depth, honest fallback wording"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "glossary.md (support file)",
+          "note": "Synthesized definitions keyed to chapters"
+        },
+        {
+          "pack": "nrc-seismic-rg-1-60-family",
+          "chapter": "cheatsheet.md (support file)",
+          "note": "Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"
         }
       ]
     },

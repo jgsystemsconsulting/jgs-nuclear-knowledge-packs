@@ -258,6 +258,17 @@
       "commercial_use": true,
       "chapters": 5,
       "status": "live"
+    },
+    {
+      "slug": "nrc-seismic-rg-1-60-family",
+      "title": "RG 1.60 Family Design Response Spectra (seismic design input orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (RG 1.60 family); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "Regulatory Guide 1.60, Design Response Spectra for Seismic Design of Nuclear Power Plants, Rev. 2, July 2014, ML13210A432; Regulatory Guide 1.61, Damping Values for Seismic Design of Nuclear Power Plants, Rev. 2, December 2023, ML23284A272; Regulatory Guide 1.92, Combining Modal Responses and Spatial Components in Seismic Response Analysis, Rev. 3, October 2012, ML12220A043",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 5,
+      "status": "live"
     }
   ],
   "planned": []

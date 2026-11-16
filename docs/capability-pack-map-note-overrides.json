@@ -832,143 +832,181 @@
       "pack": "nrc-srp-ch7-ic-overview",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "ch01-part-73-identity-and-subpart-map.md",
       "note": "Part 73 identity and subpart map A through J plus T, civil slice inventory, 73.1 purpose and scope role, eCFR issue date pin."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "ch02-protection-objectives-roles.md",
       "note": "73.20 general performance objective, 73.50 licensed activities, 73.55 power-reactor radiological sabotage, 73.100 technology-inclusive, roles only."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "ch03-access-authorization-family.md",
       "note": "73.56 personnel access authorization, 73.120 commercial program, 73.58 safety/security interface, roles only."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "ch04-cyber-and-notifications.md",
       "note": "73.110 technology-inclusive digital-systems role with RG 5.71 neighbour named only, 73.54 named only, Subpart T notifications family roles."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "ch05-maintenance-model-and-boundaries.md",
       "note": "Current-eCFR citation rule, safeguards boundary named once, fence-out records named once, no invented revision number."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "glossary.md",
       "note": "Synthesized definitions keyed to chapters."
-    } ,
+    },
     {
       "pack": "nrc-part73-physical-security-overview",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "ch01-rg-1-203-identity-and-scope.md",
       "note": "RG 1.203 identity and scope, Rev. 0 ML053500170 via 71 FR 6794, regulatory basis named only"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "ch02-evaluation-model-expectations.md",
       "note": "Evaluation-model expectations at role depth, guide body not captured"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "ch03-model-development-and-assessment-roles.md",
       "note": "Development and assessment roles, NRC staff review named as SRP 15.0.2 subject"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "ch04-grandfathering-and-srp-15-0-2-pairing.md",
       "note": "Grandfathering at recorded depth, SRP 15.0.2 pairing one statement"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "ch05-history-and-citation-record.md",
       "note": "Draft lineage at history depth, Rev. 0 citation rule, neighbours named only"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "glossary.md",
       "note": "Synthesized definitions keyed to chapters"
-    } ,
+    },
     {
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, pin rule, citation rule, thin classes, honest fallback wording"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "ch01-ch15-identity-and-slice-inventory.md",
       "note": "Chapter 15 identity and 15.0 overview slice inventory, sections 15.1 through 15.10 named only"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "ch02-alternative-source-terms-role.md",
       "note": "Section 15.0.1 alternative source terms role at section-role depth, section body not captured"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "ch03-review-of-transient-and-accident-analysis-methods.md",
       "note": "Section 15.0.2 methods review role and RG 1.203 pairing at one-statement depth"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "ch04-advanced-reactor-role-and-draft-rev-4-pending.md",
       "note": "Section 15.0.3 naming role and Draft Rev. 4 pending status via FR notices, no revision content"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "ch05-maintenance-model-and-fence-out.md",
       "note": "Maintenance model and event-class fence-out, sections 15.1 through 15.10 fence records only"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "glossary.md",
       "note": "Synthesized definitions keyed to chapters"
-    } ,
+    },
     {
       "pack": "nrc-srp-ch15-accident-analysis",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, pin rule, slice map, citation rule, thin classes, honest fallback wording"
-    }
-    ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "ch01-rg-1-208-identity-and-scope.md",
       "note": "RG 1.208 identity and scope, Rev. 0 March 2007 ML070310619 via live Division 1 listing, regulatory basis named only"
-    } ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "ch02-performance-based-approach-role.md",
       "note": "Performance-based approach role defining ground motion toward target performance goal, no criteria or targets"
-    } ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "ch03-earthquake-ground-motion-role.md",
       "note": "Earthquake ground motion role as design input definition, no spectra frequencies or parameters"
-    } ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "ch04-periodic-review-and-replacement.md",
       "note": "Periodic review record and RG 1.165 replacement lineage at history depth only"
-    } ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "ch05-citation-record-and-neighbours.md",
       "note": "Citation rule and neighbour ownership at naming depth, honest fallback wording"
-    } ,
+    },
     {
       "pack": "nrc-seismic-rg-1-208",
       "chapter": "glossary.md",
       "note": "Synthesized definitions keyed to chapters"
-    } ,
-    {"pack":"nrc-seismic-rg-1-208","chapter":"cheatsheet.md","note":"Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"}
+    },
+    {
+      "pack": "nrc-seismic-rg-1-208",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "ch01-family-identity-and-membership.md",
+      "note": "RG 1.60 design response spectra family identity and membership, three recorded pins with Federal Register anchors, role orientation only"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "ch02-rg-1-60-spectra-role.md",
+      "note": "RG 1.60 Rev. 2 July 2014 ML13210A432 design response spectra role, no spectra values or parameters"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "ch03-rg-1-61-damping-role.md",
+      "note": "RG 1.61 Rev. 2 December 2023 ML23284A272 damping values role, no damping numbers or method content"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "ch04-rg-1-92-modal-combination-role.md",
+      "note": "RG 1.92 Rev. 3 October 2012 ML12220A043 modal combination role, no equations rule tables or criteria"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "ch05-family-citation-record-and-neighbours.md",
+      "note": "Family citation record and neighbour ownership at naming depth, honest fallback wording"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters"
+    },
+    {
+      "pack": "nrc-seismic-rg-1-60-family",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording"
+    }
   ]
 }

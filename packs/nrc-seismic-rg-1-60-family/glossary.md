@@ -1,0 +1,28 @@
+# Glossary: nrc-seismic-rg-1-60-family
+
+Synthesized orientation definitions keyed to pack chapters, alphabetical, and not a substitute for guide text. No entry defines spectra values, damping numbers, equations, or criteria.
+
+- **88 FR 85824**: Federal Register citation for the RG 1.61 Rev. 2 issuance record. Carried as a history citation only. (ch05)
+- **77 FR 69509**: Federal Register citation for the RG 1.92 Rev. 3 issuance record. Carried as a history citation only. (ch05)
+- **79 FR 40795**: Federal Register citation for the RG 1.60 Rev. 2 issuance record. Carried as a history citation only. (ch05)
+- **administrative revision**: revision form recorded for RG 1.92 Rev. 3 over Rev. 2. Named at history depth only; no rule detail ships. (ch05)
+- **citation rule**: family rule that every citation names revision, month and year, and accession together for the cited member. (ch05)
+- **damping values**: seismic design input subject addressed by RG 1.61. Named as role depth only; this pack carries no numeric values. (ch01, ch03)
+- **design response spectra**: seismic design input subject addressed by RG 1.60. Named as role depth only; this pack carries no spectra values. (ch01, ch02)
+- **listing-first record**: pin record confirmed through the Division 1 listing and Federal Register issuance records. The three-pin record anchors every sentence. (ch01)
+- **listing-month note**: record that the NRC listing shows 09/2012 for RG 1.92 while the PDF cover pins October 2012. Kept at history depth only. (ch05)
+- **ML accession number**: ADAMS accession recording a document. RG 1.60 ML13210A432, RG 1.61 ML23284A272, RG 1.92 ML12220A043. (ch01, ch05)
+- **modal combination**: seismic response analysis subject addressed by RG 1.92. Named as role depth only; this pack carries no equations. (ch01, ch04)
+- **periodic review**: NRC review action confirming whether a guide remains adequate. The RG 1.60 review in January 2025 marks Revise with Rev. 2 remaining final. (ch05)
+- **pin**: recorded current identity this pack rests on: guide name, revision, date, and accession. This pack pins three members with Federal Register anchors. (ch01, ch05)
+- **Regulatory Guide 1.100**: seismic qualification guide. Named neighbour only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.122**: floor spectra guide. Named neighbour only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.132**: site geotechnical guide. Named neighbour only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.138**: site geotechnical guide. Named neighbour only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.165**: withdrawn predecessor guide. Named at history depth only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.208**: ground motion guide owned by the live seismic ground motion pack. Named neighbour only and packaged nowhere here. (ch05)
+- **Regulatory Guide 1.60**: NRC staff guidance document titled Design Response Spectra for Seismic Design of Nuclear Power Plants, Rev. 2, July 2014. This pack is orientation only, not the guide itself. (ch01, ch02)
+- **Regulatory Guide 1.61**: NRC staff guidance document titled Damping Values for Seismic Design of Nuclear Power Plants, Rev. 2, December 2023. This pack is orientation only, not the guide itself. (ch01, ch03)
+- **Regulatory Guide 1.92**: NRC staff guidance document titled Combining Modal Responses and Spatial Components in Seismic Response Analysis, Rev. 3, October 2012. This pack is orientation only, not the guide itself. (ch01, ch04)
+- **spatial components**: seismic response analysis subject addressed by RG 1.92 alongside modal combination. Named as role depth only; this pack carries no equations. (ch01, ch04)
+- **three-pin record**: the three recorded pins this pack rests on: RG 1.60 Rev. 2, July 2014, ML13210A432; RG 1.61 Rev. 2, December 2023, ML23284A272; and RG 1.92 Rev. 3, October 2012, ML12220A043. (ch01)

@@ -131,6 +131,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-23 | `nrc-transient-analysis-rg-1-203` | content | RG 1.203 Rev. 0 evaluation-model role orientation (December 2005, ML053500170, via 71 FR 6794); role orientation only, guide body not captured, live | live |
 | live-24 | `nrc-srp-ch15-accident-analysis` | content | NUREG-0800 Chapter 15 overview family (15.0 Rev. 3 ML070710376, 15.0.1 Rev. 0 ML003734190, 15.0.2 Rev. 0 ML070820123, 15.0.3 Initial Issuance ML070230012); overview slice only, event-class fence-out, live | live |
 | live-25 | `nrc-seismic-rg-1-208` | content | RG 1.208 Rev. 0 site-specific earthquake ground motion orientation (March 2007, ML070310619); role orientation only, guide body not captured, live | live |
+| live-26 | `nrc-seismic-rg-1-60-family` | content | RG 1.60 family seismic design input orientation (RG 1.60 Rev. 2 July 2014 ML13210A432; RG 1.61 Rev. 2 December 2023 ML23284A272; RG 1.92 Rev. 3 October 2012 ML12220A043); role orientation only, guide bodies not captured, live | live |
 
 ---
 
@@ -265,7 +266,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 | id | slug | wave | kind | tier | status | primary sources | depends | user job |
 |----|------|------|------|------|--------|-----------------|---------|----------|
 | I-01 | `nrc-seismic-rg-1-208` | 2 | content | 1 | live | **RG 1.208 Rev 0** Performance-Based Approach Define Site-Specific Earthquake Ground Motion (Mar 2007; periodic reviews noted). RG 1.208 Rev. 0, March 2007, ML070310619; listing pin 2026-11-16; guide body not captured, role orientation only | B-01 | Site seismic hazard / GMRS style topics |
-| I-02 | `nrc-seismic-rg-1-60-family` | 2 | content | 1 | idea | **RG 1.60** and related seismic design RGs - **VERIFY** current set and revs from Div1 1.41-1.60. | I-01 | Design response spectra / seismic design input |
+| I-02 | `nrc-seismic-rg-1-60-family` | 2 | content | 1 | live | **RG 1.60** family seismic design input orientation (RG 1.60 Rev. 2 July 2014 ML13210A432; RG 1.61 Rev. 2 December 2023 ML23284A272; RG 1.92 Rev. 3 October 2012 ML12220A043), live as live-26. | I-01 | Design response spectra / seismic design input |
 | I-03 | `nrc-external-hazards-srp-ch2-slice` | 3 | content | 1 | idea | NUREG-0800 **Chapter 2** site characteristics slice (flooding, nearby facilities, etc.). | I-01 | Site / external hazard review |
 
 ---
@@ -456,7 +457,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 25 |
+| Live packs/skills | 26 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

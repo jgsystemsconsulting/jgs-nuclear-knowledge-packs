@@ -1,0 +1,32 @@
+nrc-seismic-rg-1-60-family pack content licence
+================================================
+
+This pack is derived from:
+Regulatory Guide 1.60, Design Response Spectra for Seismic Design of Nuclear
+Power Plants, Rev. 2, July 2014, accession ML13210A432;
+Regulatory Guide 1.61, Damping Values for Seismic Design of Nuclear Power
+Plants, Rev. 2, December 2023, accession ML23284A272;
+Regulatory Guide 1.92, Combining Modal Responses and Spatial Components in
+Seismic Response Analysis, Rev. 3, October 2012, accession ML12220A043;
+publisher U.S. Nuclear Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link is published
+(see ../../docs/LICENSING.md).
+
+Each source work is a United States Government work and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute this pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+NRC is a courtesy (see repository NOTICE), not a legal obligation. NRC does
+not endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the three recorded pin records;
+no guide PDF body is captured in pack shipping. This pack covers guide role
+orientation only and carries no spectra values, damping numbers, combination
+equations, rule tables, site-specific parameters, or design specification
+content. Verbatim excerpts are capped at two sentences by licence policy and
+none are used.
+
+Repository tooling stays under the MIT licence and does not govern pack content (see
+../../LICENSE).

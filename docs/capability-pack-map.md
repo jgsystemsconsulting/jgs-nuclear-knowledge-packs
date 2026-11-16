@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 103 |
+| 3. Regulatory Framework & Staff Review | 110 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **194** |
+| **Total** | **201** |
 
 ## 1. Life Cycle & Requirements
 
@@ -151,6 +151,13 @@ Rules of construction:
 | nrc-seismic-rg-1-208 | ch05-citation-record-and-neighbours.md | Citation rule and neighbour ownership at naming depth, honest fallback wording |
 | nrc-seismic-rg-1-208 | glossary.md (support file) | Synthesized definitions keyed to chapters |
 | nrc-seismic-rg-1-208 | cheatsheet.md (support file) | Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording |
+| nrc-seismic-rg-1-60-family | ch01-family-identity-and-membership.md | RG 1.60 design response spectra family identity and membership, three recorded pins with Federal Register anchors, role orientation only |
+| nrc-seismic-rg-1-60-family | ch02-rg-1-60-spectra-role.md | RG 1.60 Rev. 2 July 2014 ML13210A432 design response spectra role, no spectra values or parameters |
+| nrc-seismic-rg-1-60-family | ch03-rg-1-61-damping-role.md | RG 1.61 Rev. 2 December 2023 ML23284A272 damping values role, no damping numbers or method content |
+| nrc-seismic-rg-1-60-family | ch04-rg-1-92-modal-combination-role.md | RG 1.92 Rev. 3 October 2012 ML12220A043 modal combination role, no equations rule tables or criteria |
+| nrc-seismic-rg-1-60-family | ch05-family-citation-record-and-neighbours.md | Family citation record and neighbour ownership at naming depth, honest fallback wording |
+| nrc-seismic-rg-1-60-family | glossary.md (support file) | Synthesized definitions keyed to chapters |
+| nrc-seismic-rg-1-60-family | cheatsheet.md (support file) | Chapter-ownership, pin rule, role map, citation rule, thin classes, honest fallback wording |
 
 ## 4. Quality Assurance Criteria
 

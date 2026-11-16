@@ -1190,5 +1190,19 @@
       "is_support": true
     } ,
     {"pack":"nrc-seismic-rg-1-208","chapter":"cheatsheet.md","cluster":"Regulatory Framework & Staff Review","is_support":true}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"ch01-family-identity-and-membership.md","cluster":"Regulatory Framework & Staff Review","is_support":false}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"ch02-rg-1-60-spectra-role.md","cluster":"Regulatory Framework & Staff Review","is_support":false}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"ch03-rg-1-61-damping-role.md","cluster":"Regulatory Framework & Staff Review","is_support":false}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"ch04-rg-1-92-modal-combination-role.md","cluster":"Regulatory Framework & Staff Review","is_support":false}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"ch05-family-citation-record-and-neighbours.md","cluster":"Regulatory Framework & Staff Review","is_support":false}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"glossary.md","cluster":"Regulatory Framework & Staff Review","is_support":true}
+,
+{"pack":"nrc-seismic-rg-1-60-family","chapter":"cheatsheet.md","cluster":"Regulatory Framework & Staff Review","is_support":true}
   ]
 }
