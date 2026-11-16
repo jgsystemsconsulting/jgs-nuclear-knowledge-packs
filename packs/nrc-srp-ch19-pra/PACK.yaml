@@ -1,0 +1,25 @@
+slug: nrc-srp-ch19-pra
+title: "NUREG-0800 Chapter 19 PRA and Severe Accidents (staff PRA review orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (NUREG-0800 Chapter 19); reconstructed by JG Systems Consulting Ltd"
+source_version: "NUREG-0800 Chapter 19, sections 19.0 Final Rev. 3 12/2015 ML15089A068, 19.1 Rev. 3 09/2012 ML12193A107, 19.2 Initial 06/2007 ML071700658, 19.3 Rev. 0 06/2014 ML14035A149, 19.4 Rev. 0 06/2015 ML13316B202, 19.5 Rev. 0 04/2013 ML12276A112"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the NUREG-0800 Chapter 19 section pins (19.0 Final Rev. 3 12/2015 ML15089A068 via FR 2016-02564, 19.1 Rev. 3 09/2012 ML12193A107 via FR 2012-23347, 19.2 through 19.5 via the live chapter listing) confirmed on the pin-check date via the live chapter listing and ADAMS PDF metadata; no section PDF body captured for pack shipping; sections 19.3 and 19.5 named as fence-out records and not packaged; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use allowed;
+  no attribution obligation and no share-alike obligation; NRC does not endorse
+  this pack; notes are synthesized orientation from the pinned Chapter 19 section
+  record (six sections, headline sections FR-noticed, confirmed via the live
+  chapter listing and ADAMS metadata on 2026-11-16), not copied wholesale; no
+  section PDF body was captured for pack shipping; the pack covers the PRA and
+  severe-accident slices only and names sections 19.3 and 19.5 as fence-out
+  records; verbatim excerpts capped at two sentences by licence policy and none
+  used; these notes are not legal or licensing advice, are not a staff review,
+  adequacy determination, or acceptance verdict for any real application, and
+  carry no plant-specific licensing basis.

@@ -1,0 +1,30 @@
+nrc-srp-ch19-pra pack content licence
+========================================
+
+This pack is derived from:
+NUREG-0800, Standard Review Plan for the Review of Safety Analysis Reports
+for Nuclear Power Plants (LWR Edition), Chapter 19 sections as pinned in the
+source_version record of PACK.yaml (19.0 Final Rev. 3 12/2015 ML15089A068,
+19.1 Rev. 3 09/2012 ML12193A107, 19.2 Initial 06/2007 ML071700658,
+19.3 Rev. 0 06/2014 ML14035A149, 19.4 Rev. 0 06/2015 ML13316B202,
+19.5 Rev. 0 04/2013 ML12276A112), publisher U.S. Nuclear Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link published
+(see ../../docs/LICENSING.md).
+
+The source is a work of the United States Government and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute this pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+NRC is a courtesy (see repository NOTICE), not a legal obligation. NRC does
+not endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded section pins;
+no section PDF body was captured for pack shipping. The pack covers the PRA
+and severe-accident slices only, and sections 19.3 and 19.5 are named, not
+packaged. Verbatim excerpts are capped at two sentences by licence policy and
+none are used.
+
+Repository tooling stays MIT and does not govern pack content (see
+../../LICENSE).

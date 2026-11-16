@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "map_version": "0.1.0",
-  "generated_on": "2026-11-15",
+  "generated_on": "2026-11-16",
   "notes": [
     {
       "pack": "nrc-nuclear",
@@ -762,6 +762,41 @@
       "pack": "nrc-pra-nureg-1855",
       "chapter": "cheatsheet.md",
       "note": "chapter-ownership, pin rule, citation record, three-pack pairing map, thin classes, honest fallback wording"
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch01-pra-and-severe-accident-evaluation-new-reactors.md",
+      "note": "Chapter 19 identity and section-wise inventory, 19.0 role for new-reactor PRA and severe-accident evaluation, Final Rev. 3 ML15089A068 via FR 2016-02564."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch02-determining-pra-technical-adequacy.md",
+      "note": "19.1 role determining PRA technical adequacy for risk-informed activities, Rev. 3 ML12193A107 via FR 2012-23347, pairing with RG 1.200 and NUREG-1855 named only."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch03-risk-information-licensing-basis-changes.md",
+      "note": "19.2 role for risk information in permanent licensing-basis changes, Initial Issuance ML071700658, pairing with RG 1.174 named only."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch04-loss-of-large-areas-guidance.md",
+      "note": "19.4 severe-accident strategies role for loss of large areas, Rev. 0 ML13316B202."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch05-maintenance-model-and-chapter-boundaries.md",
+      "note": "Section-wise citation rule, fence-out records 19.3 and 19.5 named only, no whole-book or whole-chapter revision."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters."
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
     }
   ]
 }

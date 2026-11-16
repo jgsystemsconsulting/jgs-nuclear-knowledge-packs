@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "map_version": "0.1.0",
-  "generated_on": "2026-11-15",
+  "generated_on": "2026-11-16",
   "rules_of_construction": [
     "Every chapter in every pack under packs/<slug>/chapters/ is assigned to exactly one capability cluster (best fit).",
     "Cross-cutting chapters carry a remark noting the strong secondary fit.",
@@ -938,6 +938,48 @@
     },
     {
       "pack": "nrc-pra-nureg-1855",
+      "chapter": "cheatsheet.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch01-pra-and-severe-accident-evaluation-new-reactors.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch02-determining-pra-technical-adequacy.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch03-risk-information-licensing-basis-changes.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch04-loss-of-large-areas-guidance.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "ch05-maintenance-model-and-chapter-boundaries.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": false
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
+      "chapter": "glossary.md",
+      "cluster": "Risk-Informed Decisionmaking",
+      "is_support": true
+    },
+    {
+      "pack": "nrc-srp-ch19-pra",
       "chapter": "cheatsheet.md",
       "cluster": "Risk-Informed Decisionmaking",
       "is_support": true

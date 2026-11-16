@@ -4,7 +4,7 @@
   "sector_slug": "nuclear",
   "scope": "Nuclear",
   "version": "0.3.0",
-  "updated": "2026-11-15",
+  "updated": "2026-11-16",
   "packs": [
     {
       "slug": "nrc-nuclear",
@@ -191,6 +191,17 @@
       "license_tier": 1,
       "commercial_use": true,
       "chapters": 6,
+      "status": "live"
+    },
+    {
+      "slug": "nrc-srp-ch19-pra",
+      "title": "NUREG-0800 Chapter 19 PRA and Severe Accidents (staff PRA review orientation)",
+      "publisher": "U.S. Nuclear Regulatory Commission (NUREG-0800 Chapter 19); reconstructed by JG Systems Consulting Ltd",
+      "source_version": "NUREG-0800 Chapter 19, sections 19.0 Final Rev. 3 12/2015 ML15089A068, 19.1 Rev. 3 09/2012 ML12193A107, 19.2 Initial 06/2007 ML071700658, 19.3 Rev. 0 06/2014 ML14035A149, 19.4 Rev. 0 06/2015 ML13316B202, 19.5 Rev. 0 04/2013 ML12276A112",
+      "license": "Public Domain (US Government work, 17 U.S.C. 105)",
+      "license_tier": 1,
+      "commercial_use": true,
+      "chapters": 5,
       "status": "live"
     }
   ],

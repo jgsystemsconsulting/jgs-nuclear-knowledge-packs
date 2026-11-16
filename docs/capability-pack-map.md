@@ -17,12 +17,12 @@ Rules of construction:
 | 2. Verification & Testing | 2 |
 | 3. Regulatory Framework & Staff Review | 68 |
 | 4. Quality Assurance Criteria | 16 |
-| 5. Risk-Informed Decisionmaking | 24 |
+| 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **152** |
+| **Total** | **159** |
 
 ## 1. Life Cycle & Requirements
 
@@ -166,6 +166,13 @@ Rules of construction:
 | nrc-pra-nureg-1855 | ch06-neighbours-interfaces-and-limits.md | neighbour ownership in prose, Chapter 19 named only, three-family picture and limits with honest fallback |
 | nrc-pra-nureg-1855 | glossary.md (support file) | synthesized definitions keyed to chapters |
 | nrc-pra-nureg-1855 | cheatsheet.md (support file) | chapter-ownership, pin rule, citation record, three-pack pairing map, thin classes, honest fallback wording |
+| nrc-srp-ch19-pra | ch01-pra-and-severe-accident-evaluation-new-reactors.md | Chapter 19 identity and section-wise inventory, 19.0 role for new-reactor PRA and severe-accident evaluation, Final Rev. 3 ML15089A068 via FR 2016-02564. |
+| nrc-srp-ch19-pra | ch02-determining-pra-technical-adequacy.md | 19.1 role determining PRA technical adequacy for risk-informed activities, Rev. 3 ML12193A107 via FR 2012-23347, pairing with RG 1.200 and NUREG-1855 named only. |
+| nrc-srp-ch19-pra | ch03-risk-information-licensing-basis-changes.md | 19.2 role for risk information in permanent licensing-basis changes, Initial Issuance ML071700658, pairing with RG 1.174 named only. |
+| nrc-srp-ch19-pra | ch04-loss-of-large-areas-guidance.md | 19.4 severe-accident strategies role for loss of large areas, Rev. 0 ML13316B202. |
+| nrc-srp-ch19-pra | ch05-maintenance-model-and-chapter-boundaries.md | Section-wise citation rule, fence-out records 19.3 and 19.5 named only, no whole-book or whole-chapter revision. |
+| nrc-srp-ch19-pra | glossary.md (support file) | Synthesized definitions keyed to chapters. |
+| nrc-srp-ch19-pra | cheatsheet.md (support file) | Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording. |
 
 ## 6. Cyber Security Programs
 

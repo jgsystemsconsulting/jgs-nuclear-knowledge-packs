@@ -43,6 +43,7 @@
     "./packs/nuclear-signpost/SKILL.md",
     "./packs/nrc-part21-defect-reporting/SKILL.md",
     "./packs/nrc-srp-intro-review-process/SKILL.md",
-    "./packs/nrc-pra-nureg-1855/SKILL.md"
+    "./packs/nrc-pra-nureg-1855/SKILL.md",
+"./packs/nrc-srp-ch19-pra/SKILL.md"
   ]
 }
