@@ -1,0 +1,25 @@
+slug: nrc-transient-analysis-rg-1-203
+title: "RG 1.203 Transient and Accident Analysis Methods (evaluation-model orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (RG 1.203); reconstructed by JG Systems Consulting Ltd"
+source_version: "Regulatory Guide 1.203, Rev. 0, December 2005, ML053500170"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes from the RG 1.203 (Rev. 0, December 2005, ML053500170) pin facts confirmed through Federal Register notice E6-1774 (71 FR 6794), which names the guide and accession; guide body not captured for pack shipping; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use
+  allowed; no attribution obligation and no share-alike obligation; NRC
+  does not endorse this pack; notes are synthesized orientation from the
+  pinned RG 1.203 Rev. 0 (December 2005, ML053500170, issued via 71 FR
+  6794) pin facts confirmed on 2026-11-16, not copied wholesale; the
+  guide body was not captured for pack shipping; the pack carries
+  evaluation-model role orientation only and ships no model criteria or
+  evaluation-method content; verbatim excerpts capped at two sentences
+  by licence policy and none used; these notes are not legal,
+  licensing, or safety-analysis advice and are not a determination that
+  any real evaluation model is acceptable or approved.

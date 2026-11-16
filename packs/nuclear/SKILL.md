@@ -167,11 +167,15 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | Part 73 protection objectives | Part 73 performance objective, 73.55 radiological sabotage, 73.100 technology-inclusive | `nrc-part73-physical-security-overview` |
 | Part 73 access authorization shape | Part 73 access authorization, 73.56, 73.120 commercial | `nrc-part73-physical-security-overview` |
 | Part 73 security notifications | Part 73 notifications, Subpart T, 73.1200 event notification | `nrc-part73-physical-security-overview` |
+| RG 1.203 evaluation models | RG 1.203, evaluation models, transient and accident analysis methods guide | `nrc-transient-analysis-rg-1-203` |
+| RG 1.203 scope and audience | RG 1.203 scope, evaluation model developers and assessors | `nrc-transient-analysis-rg-1-203` |
+| RG 1.203 grandfathering | RG 1.203 grandfathering, previously approved evaluation models | `nrc-transient-analysis-rg-1-203` |
+| RG 1.203 citation record | RG 1.203 citation, ML053500170, RG 1.203 Rev 0 | `nrc-transient-analysis-rg-1-203` |
 
 ### Agency contexts
 | Agency | Keywords | Packs |
 |---|---|---|
-| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview` |
+| NRC | NRC, Nuclear Regulatory Commission, NUREG-0800, SRP, Standard Review Plan, Regulatory Guide, NUREG-0700 HSI | `nrc-nuclear`, `nrc-10cfr-part50-licensing-basis`, `nrc-btp-7-18-plc`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203` |
 
 ### Deliverables
 | Deliverable | Keywords | Draft | Review | Verify |
@@ -199,6 +203,7 @@ Output goes in the reply unless the user names a file. A deliverable with no mat
 | SRP Chapter 19 PRA question list | SRP Chapter 19 questions, SRP PRA review questions, chapter 19 orientation question list | `nrc-srp-ch19-pra` | `nrc-srp-ch19-pra` | `nrc-srp-ch19-pra` |
 | SRP Chapter 7 question list | SRP Chapter 7 questions, SRP I&C review questions, chapter 7 orientation question list | `nrc-srp-ch7-ic-overview` | `nrc-srp-ch7-ic-overview` | `nrc-srp-ch7-ic-overview` |
 | Part 73 shape question list | Part 73 questions, physical security shape questions, Part 73 orientation question list | `nrc-part73-physical-security-overview` | `nrc-part73-physical-security-overview` | `nrc-part73-physical-security-overview` |
+| RG 1.203 question list | RG 1.203 questions, evaluation model orientation questions, RG 1.203 question list | `nrc-transient-analysis-rg-1-203` | `nrc-transient-analysis-rg-1-203` | `nrc-transient-analysis-rg-1-203` |
 
 ### Licences
 | Pack | Licence |
@@ -233,8 +238,8 @@ noted and skipped; if none remain, fall back to route-only.
 - Deliverable stage chains come only from Deliverables rows; empty cells skip that stage.
 - `/nuclear` never overwrites an existing file without a yes at a gate.
 - **Sector charter.** Catalogue covers civilian nuclear power plant digital I&C
-software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, SRP Chapter 19 PRA and severe-accident orientation, SRP Chapter 7 I&C overview orientation, and Part 73 physical security shape orientation under live packs
-(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`) plus name-only
+software assurance, Part 50 and Part 52 licensing orientation, non-LWR PDC development orientation, non-LWR licensing basis methodology orientation, fire protection program orientation, human factors and HSI design review orientation, Part 21 duty orientation, SRP introduction and review-process orientation, PRA uncertainty treatment orientation, SRP Chapter 19 PRA and severe-accident orientation, SRP Chapter 7 I&C overview orientation, Part 73 physical security shape orientation, and RG 1.203 evaluation-model orientation under live packs
+(today: `nrc-nuclear`, `nrc-btp-7-18-plc`, `nrc-10cfr-part50-licensing-basis`, `nrc-qa-rg-1-28`, `nrc-risk-informed-rg-1-174`, `nrc-cyber-rg-5-71`, `nrc-accident-monitoring-rg-1-97`, `nrc-10cfr-part52-col`, `nrc-app-b-criteria`, `nrc-pra-adequacy-rg-1-200`, `nrc-non-lwr-pdc-rg-1-232`, `nrc-non-lwr-ticap-rg-1-233`, `nrc-fire-rg-1-189`, `nrc-hsi-nureg-0700`, `nrc-part21-defect-reporting`, `nrc-srp-intro-review-process`, `nrc-pra-nureg-1855`, `nrc-srp-ch19-pra`, `nrc-srp-ch7-ic-overview`, `nrc-part73-physical-security-overview`, `nrc-transient-analysis-rg-1-203`) plus name-only
   standards signposts. It is not a general nuclear engineering library.
 - **Never route or invent content for:** nuclear weapons or weapons-design
   physics; classified, export-controlled, or safeguards-sensitive material

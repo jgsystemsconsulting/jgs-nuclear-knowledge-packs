@@ -1,0 +1,26 @@
+nrc-transient-analysis-rg-1-203 pack content licence
+=======================================================
+
+This pack derived from:
+Regulatory Guide 1.203, Transient and Accident Analysis Methods,
+Rev. 0, December 2005, accession ML053500170, publisher U.S. Nuclear
+Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link published
+(see ../../docs/LICENSING.md).
+
+The source is a work of the United States Government and not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute the pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+NRC is a courtesy (see repository NOTICE), not a legal obligation. NRC does
+not endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded pin;
+the guide body was not captured for pack shipping. The pack carries
+evaluation-model role orientation only. Verbatim excerpts capped at two
+sentences by licence policy and none used.
+
+Repository tooling stays MIT and does not govern pack content (see
+../../LICENSE).

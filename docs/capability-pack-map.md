@@ -15,14 +15,14 @@ Rules of construction:
 |---|---|
 | 1. Life Cycle & Requirements | 8 |
 | 2. Verification & Testing | 2 |
-| 3. Regulatory Framework & Staff Review | 82 |
+| 3. Regulatory Framework & Staff Review | 89 |
 | 4. Quality Assurance Criteria | 16 |
 | 5. Risk-Informed Decisionmaking | 31 |
 | 6. Cyber Security Programs | 8 |
 | 7. Accident Monitoring | 8 |
 | 8. Fire Protection Programs | 9 |
 | 9. Human Factors & HSI | 9 |
-| **Total** | **173** |
+| **Total** | **180** |
 
 ## 1. Life Cycle & Requirements
 
@@ -130,6 +130,13 @@ Rules of construction:
 | nrc-part73-physical-security-overview | ch05-maintenance-model-and-boundaries.md | Current-eCFR citation rule, safeguards boundary named once, fence-out records named once, no invented revision number. |
 | nrc-part73-physical-security-overview | glossary.md (support file) | Synthesized definitions keyed to chapters. |
 | nrc-part73-physical-security-overview | cheatsheet.md (support file) | Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording. |
+| nrc-transient-analysis-rg-1-203 | ch01-rg-1-203-identity-and-scope.md | RG 1.203 identity and scope, Rev. 0 ML053500170 via 71 FR 6794, regulatory basis named only |
+| nrc-transient-analysis-rg-1-203 | ch02-evaluation-model-expectations.md | Evaluation-model expectations at role depth, guide body not captured |
+| nrc-transient-analysis-rg-1-203 | ch03-model-development-and-assessment-roles.md | Development and assessment roles, NRC staff review named as SRP 15.0.2 subject |
+| nrc-transient-analysis-rg-1-203 | ch04-grandfathering-and-srp-15-0-2-pairing.md | Grandfathering at recorded depth, SRP 15.0.2 pairing one statement |
+| nrc-transient-analysis-rg-1-203 | ch05-history-and-citation-record.md | Draft lineage at history depth, Rev. 0 citation rule, neighbours named only |
+| nrc-transient-analysis-rg-1-203 | glossary.md (support file) | Synthesized definitions keyed to chapters |
+| nrc-transient-analysis-rg-1-203 | cheatsheet.md (support file) | Chapter-ownership, pin rule, citation rule, thin classes, honest fallback wording |
 
 ## 4. Quality Assurance Criteria
 

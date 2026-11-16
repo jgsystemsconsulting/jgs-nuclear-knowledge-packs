@@ -128,6 +128,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-20 | `nrc-srp-ch19-pra` | content | NUREG-0800 Chapter 19 PRA and severe-accident orientation (six section pins; 19.0 Final Rev. 3 ML15089A068, 19.1 Rev. 3 ML12193A107); slices only, no section content, live | live |
 | live-21 | `nrc-srp-ch7-ic-overview` | content | NUREG-0800 Chapter 7 I&C orientation (four section pins; 7.0 Rev. 7 ML16020A049, 7.1 Rev. 6 ML16020A050); slices only, no section content, live | live |
 | live-22 | `nrc-part73-physical-security-overview` | content | 10 CFR Part 73 physical protection shape map (civil power-reactor slice, eCFR pin 2026-11-12); shape map only, no requirement text, live | live |
+| live-23 | `nrc-transient-analysis-rg-1-203` | content | RG 1.203 Rev. 0 evaluation-model role orientation (December 2005, ML053500170, via 71 FR 6794); role orientation only, guide body not captured, live | live |
 
 ---
 
@@ -220,7 +221,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 
 | id | slug | wave | kind | tier | status | primary sources | depends | user job |
 |----|------|------|------|------|--------|-----------------|---------|----------|
-| E-01 | `nrc-transient-analysis-rg-1-203` | 2 | content | 1 | idea | **RG 1.203 Rev 0** Transient and Accident Analysis Methods (listing). | B-01 | Evaluation model / analysis method expectations |
+| E-01 | `nrc-transient-analysis-rg-1-203` | 2 | content | 1 | live | **RG 1.203 Rev 0** Transient and Accident Analysis Methods (listing). RG 1.203 Rev. 0, December 2005, ML053500170; FR-first pin 71 FR 6794 (E6-1774) 2026-11-16; draft lineage DG-1096; guide body not captured, role orientation only | B-01 | Evaluation model / analysis method expectations |
 | E-02 | `nrc-srp-ch15-accident-analysis` | 2 | content | 1 | idea | NUREG-0800 **Chapter 15** (split if huge: 15.0 overview pack, then event-class packs). | E-01 | FSAR Ch15 staff review topics |
 | E-03 | `nrc-srp-ch4-reactor` | 3 | content | 1 | idea | NUREG-0800 **Chapter 4** reactor slice. | E-02 | Core/fuel design review interface |
 | E-04 | `nrc-srp-ch6-esf` | 3 | content | 1 | idea | NUREG-0800 **Chapter 6** engineered safety features slice. | E-02 | ESF review topics |
@@ -453,7 +454,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 22 |
+| Live packs/skills | 23 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

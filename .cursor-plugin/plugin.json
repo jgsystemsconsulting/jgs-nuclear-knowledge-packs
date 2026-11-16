@@ -46,6 +46,7 @@
     "./packs/nrc-pra-nureg-1855/SKILL.md",
 "./packs/nrc-srp-ch19-pra/SKILL.md",
     "./packs/nrc-srp-ch7-ic-overview/SKILL.md",
-    "./packs/nrc-part73-physical-security-overview/SKILL.md"
+    "./packs/nrc-part73-physical-security-overview/SKILL.md",
+    "./packs/nrc-transient-analysis-rg-1-203/SKILL.md"
   ]
 }

@@ -475,6 +475,41 @@
           "pack": "nrc-part73-physical-security-overview",
           "chapter": "cheatsheet.md (support file)",
           "note": "Chapter-ownership, slice map, pin rule, citation rule, thin classes, honest fallback wording."
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "ch01-rg-1-203-identity-and-scope.md",
+          "note": "RG 1.203 identity and scope, Rev. 0 ML053500170 via 71 FR 6794, regulatory basis named only"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "ch02-evaluation-model-expectations.md",
+          "note": "Evaluation-model expectations at role depth, guide body not captured"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "ch03-model-development-and-assessment-roles.md",
+          "note": "Development and assessment roles, NRC staff review named as SRP 15.0.2 subject"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "ch04-grandfathering-and-srp-15-0-2-pairing.md",
+          "note": "Grandfathering at recorded depth, SRP 15.0.2 pairing one statement"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "ch05-history-and-citation-record.md",
+          "note": "Draft lineage at history depth, Rev. 0 citation rule, neighbours named only"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "glossary.md (support file)",
+          "note": "Synthesized definitions keyed to chapters"
+        },
+        {
+          "pack": "nrc-transient-analysis-rg-1-203",
+          "chapter": "cheatsheet.md (support file)",
+          "note": "Chapter-ownership, pin rule, citation rule, thin classes, honest fallback wording"
         }
       ]
     },
