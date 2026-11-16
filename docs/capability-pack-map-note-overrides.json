@@ -902,6 +902,41 @@
       "pack": "nrc-transient-analysis-rg-1-203",
       "chapter": "cheatsheet.md",
       "note": "Chapter-ownership, pin rule, citation rule, thin classes, honest fallback wording"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch01-ch15-identity-and-slice-inventory.md",
+      "note": "Chapter 15 identity and 15.0 overview slice inventory, sections 15.1 through 15.10 named only"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch02-alternative-source-terms-role.md",
+      "note": "Section 15.0.1 alternative source terms role at section-role depth, section body not captured"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch03-review-of-transient-and-accident-analysis-methods.md",
+      "note": "Section 15.0.2 methods review role and RG 1.203 pairing at one-statement depth"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch04-advanced-reactor-role-and-draft-rev-4-pending.md",
+      "note": "Section 15.0.3 naming role and Draft Rev. 4 pending status via FR notices, no revision content"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch05-maintenance-model-and-fence-out.md",
+      "note": "Maintenance model and event-class fence-out, sections 15.1 through 15.10 fence records only"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "glossary.md",
+      "note": "Synthesized definitions keyed to chapters"
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "cheatsheet.md",
+      "note": "Chapter-ownership, pin rule, slice map, citation rule, thin classes, honest fallback wording"
     }
   ]
 }

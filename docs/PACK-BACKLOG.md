@@ -129,6 +129,7 @@ See also root `README.md` § Out of scope and `/nuclear` Scope & Limits.
 | live-21 | `nrc-srp-ch7-ic-overview` | content | NUREG-0800 Chapter 7 I&C orientation (four section pins; 7.0 Rev. 7 ML16020A049, 7.1 Rev. 6 ML16020A050); slices only, no section content, live | live |
 | live-22 | `nrc-part73-physical-security-overview` | content | 10 CFR Part 73 physical protection shape map (civil power-reactor slice, eCFR pin 2026-11-12); shape map only, no requirement text, live | live |
 | live-23 | `nrc-transient-analysis-rg-1-203` | content | RG 1.203 Rev. 0 evaluation-model role orientation (December 2005, ML053500170, via 71 FR 6794); role orientation only, guide body not captured, live | live |
+| live-24 | `nrc-srp-ch15-accident-analysis` | content | NUREG-0800 Chapter 15 overview family (15.0 Rev. 3 ML070710376, 15.0.1 Rev. 0 ML003734190, 15.0.2 Rev. 0 ML070820123, 15.0.3 Initial Issuance ML070230012); overview slice only, event-class fence-out, live | live |
 
 ---
 
@@ -222,7 +223,7 @@ Closest to `nrc-nuclear`. Do these first after any tooling debt.
 | id | slug | wave | kind | tier | status | primary sources | depends | user job |
 |----|------|------|------|------|--------|-----------------|---------|----------|
 | E-01 | `nrc-transient-analysis-rg-1-203` | 2 | content | 1 | live | **RG 1.203 Rev 0** Transient and Accident Analysis Methods (listing). RG 1.203 Rev. 0, December 2005, ML053500170; FR-first pin 71 FR 6794 (E6-1774) 2026-11-16; draft lineage DG-1096; guide body not captured, role orientation only | B-01 | Evaluation model / analysis method expectations |
-| E-02 | `nrc-srp-ch15-accident-analysis` | 2 | content | 1 | idea | NUREG-0800 **Chapter 15** (split if huge: 15.0 overview pack, then event-class packs). | E-01 | FSAR Ch15 staff review topics |
+| E-02 | `nrc-srp-ch15-accident-analysis` | 2 | content | 1 | live | NUREG-0800 **Chapter 15** (split if huge: 15.0 overview pack, then event-class packs). 15.0 Rev. 3 03/2007 ML070710376, 15.0.1 Rev. 0 07/2000 ML003734190, 15.0.2 Rev. 0 03/2007 ML070820123, 15.0.3 Initial Issuance 03/2007 ML070230012; Draft Rev. 4 pending via FR 2023-22052 and 2023-16398, pin 2026-11-16; overview slice only, event-class fence-out | E-01 | FSAR Ch15 staff review topics |
 | E-03 | `nrc-srp-ch4-reactor` | 3 | content | 1 | idea | NUREG-0800 **Chapter 4** reactor slice. | E-02 | Core/fuel design review interface |
 | E-04 | `nrc-srp-ch6-esf` | 3 | content | 1 | idea | NUREG-0800 **Chapter 6** engineered safety features slice. | E-02 | ESF review topics |
 
@@ -454,7 +455,7 @@ Offline domain knowledge filled chapter sketches and theme cuts. ML accessions f
 
 | bucket | count |
 |--------|-------|
-| Live packs/skills | 23 |
+| Live packs/skills | 24 |
 | Content candidates | ~45 |
 | Signpost candidates | ~6 |
 | Orchestrator-extend | ~4 |

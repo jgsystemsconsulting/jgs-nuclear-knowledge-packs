@@ -1109,6 +1109,48 @@
       "chapter": "cheatsheet.md",
       "cluster": "Regulatory Framework & Staff Review",
       "is_support": true
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch01-ch15-identity-and-slice-inventory.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch02-alternative-source-terms-role.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch03-review-of-transient-and-accident-analysis-methods.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch04-advanced-reactor-role-and-draft-rev-4-pending.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "ch05-maintenance-model-and-fence-out.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": false
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "glossary.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
+    } ,
+    {
+      "pack": "nrc-srp-ch15-accident-analysis",
+      "chapter": "cheatsheet.md",
+      "cluster": "Regulatory Framework & Staff Review",
+      "is_support": true
     }
   ]
 }

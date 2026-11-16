@@ -1,0 +1,30 @@
+nrc-srp-ch15-accident-analysis pack content licence
+========================================
+
+This pack is derived from:
+NUREG-0800, Standard Review Plan for the Review of Safety Analysis Reports
+for Nuclear Power Plants (LWR Edition), Chapter 15 sections pinned in
+the source_version record of PACK.yaml (15.0 Rev. 3 03/2007 ML070710376,
+15.0.1 Rev. 0 07/2000 ML003734190, 15.0.2 Rev. 0 03/2007 ML070820123,
+15.0.3 Initial Issuance 03/2007 ML070230012), publisher U.S. Nuclear
+Regulatory Commission.
+
+Source licence: Public Domain (US Government work, 17 U.S.C. 105) (tier 1;
+see ../../docs/SOURCE-VETTING.md). No source-material download link is published
+(see ../../docs/LICENSING.md).
+
+The source work is a United States Government work and is not subject to
+copyright protection in the United States. Anyone may reproduce, transform,
+and redistribute this pack for any purpose including commercially, without
+permission and without attribution or share-alike obligation. Attribution to
+the NRC is a courtesy (see repository NOTICE), not a legal obligation. The NRC does
+not endorse this pack or its authors.
+
+Pack content is synthesized orientation keyed to the recorded section pins;
+no section PDF body is captured for pack shipping. This pack covers the 15.0
+overview family slices only, and sections 15.1 through 15.10 event-class
+sections are named as fence-out records, not packaged. Verbatim excerpts are
+capped at two sentences by licence policy and none are used.
+
+Repository tooling stays MIT and does not govern pack content (see
+../../LICENSE).

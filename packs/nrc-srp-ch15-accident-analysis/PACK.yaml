@@ -1,0 +1,26 @@
+slug: nrc-srp-ch15-accident-analysis
+title: "NUREG-0800 Chapter 15 Accident Analysis (SRP 15.0 overview orientation)"
+publisher: "U.S. Nuclear Regulatory Commission (NUREG-0800 Chapter 15); reconstructed by JG Systems Consulting Ltd"
+source_version: "NUREG-0800 Chapter 15, sections 15.0 Rev. 3 03/2007 ML070710376, 15.0.1 Rev. 0 07/2000 ML003734190, 15.0.2 Rev. 0 03/2007 ML070820123, 15.0.3 Initial Issuance 03/2007 ML070230012"
+license: "Public Domain (US Government work, 17 U.S.C. 105)"
+license_tier: 1
+commercial_use: true
+share_alike: false
+attribution_required: false
+build:
+  method: "Reconstructed reference notes NUREG-0800 Chapter 15 section pins (15.0 Rev. 3 03/2007 ML070710376 with Draft Rev. 4 07/2023 ML22319A149 pending through FR 2023-22052 and 2023-16398, 15.0.1 Rev. 0 07/2000 ML003734190, 15.0.2 Rev. 0 03/2007 ML070820123 via live chapter listing and ADAMS metadata, 15.0.3 Initial Issuance 03/2007 ML070230012) confirmed on pin-check date; no section PDF body captured pack shipping; sections 15.1 through 15.10 event-class sections named fence-out records and not packaged; synthesized orientation, zero quotations"
+  chapters: 5
+  built_on: "2026-11-16"
+notes: >
+  US Government work, public domain under 17 U.S.C. 105; commercial use allowed;
+  no attribution obligation and no share-alike obligation; NRC does not endorse
+  this pack; notes are synthesized orientation keyed to the recorded Chapter 15
+  overview-family pin record (four sections, confirmed via live chapter listing
+  and ADAMS metadata on 2026-11-16), not copied wholesale; no section PDF body
+  is captured pack shipping; this pack covers the 15.0 overview family only and
+  sections 15.1 through 15.10 event-class sections are fence-out records, named
+  once in ch05, not packaged; no whole-book or whole-chapter revision number
+  exists or ships; no acceptance criterion, dose value, source term value,
+  evaluation model instruction, staff review procedure, or event analysis content
+  ships; zero quotations; no source-material URLs in pack files; verdict and
+  advice requests are refused.
