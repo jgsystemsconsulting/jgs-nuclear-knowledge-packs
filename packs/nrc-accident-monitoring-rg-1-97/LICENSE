@@ -30,4 +30,4 @@ no instrumentation design how-to, and no variable list or design detail
 appear in this pack.
 
 NOTE: this file governs the CONTENT of this pack. Repository tooling stays
-MIT and does not govern pack content (see ../../LICENSE).
+MPL-2.0 and does not govern pack content (see ../../LICENSE).

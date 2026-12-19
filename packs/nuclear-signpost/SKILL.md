@@ -109,6 +109,6 @@ the repo link policy bars source-material URLs everywhere else.
 - Not legal or licensing advice. Not a substitute for the authentic standard or for the plant licensing basis.
 
 ---
-*Signpost content (c) JG Systems Consulting Ltd. (MIT). Standard designations and titles
+*Signpost content (c) JG Systems Consulting Ltd. (MPL-2.0). Standard designations and titles
 are named for reference only; "IEEE", "IEC", "IAEA", "ASME", "NFPA", "ANS", and document numbers are the
 property of their respective owners. Named for identification, not endorsement.*

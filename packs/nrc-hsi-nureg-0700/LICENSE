@@ -30,4 +30,4 @@ this pack contains zero quotations. NUREG-0800 and NUREG-0711 are
 named only as related review guidance, not sources.
 
 NOTE: this file governs CONTENT of the pack. Repository tooling
-stays MIT and does not govern pack content (see ../../LICENSE).
+stays MPL-2.0 and does not govern pack content (see ../../LICENSE).

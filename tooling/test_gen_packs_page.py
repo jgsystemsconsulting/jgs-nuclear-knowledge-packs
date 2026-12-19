@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """href-attribute escape regression for gen_packs_page.render (spec P6, AD-3/AD-4).
 
 Run:  python -X utf8 -I tooling/test_gen_packs_page.py

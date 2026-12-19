@@ -35,4 +35,4 @@ excerpts capped at two sentences. The pack carries no staff positions
 stated as requirements.
 
 NOTE: this file governs the CONTENT of the pack. Repository tooling stays
-MIT and does not govern pack content (see ../../LICENSE).
+MPL-2.0 and does not govern pack content (see ../../LICENSE).

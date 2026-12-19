@@ -25,4 +25,4 @@ Reconstruction: pack content is synthesized orientation notes. The PDF body
 was not captured. This pack contains zero quotations from the BTP.
 
 NOTE: this file governs the CONTENT of this pack. Repository tooling stays
-MIT and does not govern pack content (see ../../LICENSE).
+MPL-2.0 and does not govern pack content (see ../../LICENSE).

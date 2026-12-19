@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see ../LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see ../LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """Assert-based checks for the .zcode member of SKIP_DIRS in check_release.main().
 
 Run: python tooling/test_check_release_skip_zcode.py

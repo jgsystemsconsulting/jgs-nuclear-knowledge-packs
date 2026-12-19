@@ -1,12 +1,12 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 <h1 align="center">jgs-nuclear-knowledge-packs</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT%20(tooling)-blue" alt="License: MIT (tooling)">
+  <img src="https://img.shields.io/badge/license-MPL--2.0%20(tooling)-blue" alt="License: MPL-2.0 (tooling)">
   <img src="https://img.shields.io/badge/version-0.3.0-green" alt="Version 0.3.0">
 </p>
 
@@ -16,7 +16,7 @@ SPDX-License-Identifier: MIT
   the right packs.</strong>
 </p>
 
-**Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
+**Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
 
 ---
 
@@ -117,4 +117,4 @@ Two separable layers:
   NRC-derived material. Attributions and caveats live in [NOTICE](NOTICE) and
   each `packs/<slug>/LICENSE`; the model is set out in
   [docs/LICENSING.md](docs/LICENSING.md).
-- **Tooling and scaffolding:** [MIT](LICENSE) (JG Systems Consulting Ltd.).
+- **Tooling and scaffolding:** [MPL-2.0](LICENSE) (JG Systems Consulting Ltd.).

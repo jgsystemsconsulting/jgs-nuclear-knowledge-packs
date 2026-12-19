@@ -26,5 +26,5 @@ and severe-accident slices only, and sections 19.3 and 19.5 are named, not
 packaged. Verbatim excerpts are capped at two sentences by licence policy and
 none are used.
 
-Repository tooling stays MIT and does not govern pack content (see
+Repository tooling stays MPL-2.0 and does not govern pack content (see
 ../../LICENSE).

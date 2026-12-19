@@ -26,5 +26,5 @@ overview family slices only, and sections 15.1 through 15.10 event-class
 sections are named as fence-out records, not packaged. Verbatim excerpts are
 capped at two sentences by licence policy and none are used.
 
-Repository tooling stays MIT and does not govern pack content (see
+Repository tooling stays MPL-2.0 and does not govern pack content (see
 ../../LICENSE).

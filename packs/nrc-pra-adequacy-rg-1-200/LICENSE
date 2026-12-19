@@ -28,4 +28,4 @@ NUREG-1855 and SRP Chapter 19 are named only. RG 1.174 is named in prose as
 the decision-framework neighbour and is never reproduced.
 
 NOTE: this file governs the CONTENT of this pack. Repository tooling stays
-MIT and does not govern pack content (see ../../LICENSE).
+MPL-2.0 and does not govern pack content (see ../../LICENSE).
